@@ -18,6 +18,37 @@
 
 中文协议正文是本仓库的规范性参考文本。README、元数据、使用说明及示例不增加、替代或修改正文规则。该原型不代表原点学完整理论体系、运算能力及适用边界。
 
+## 语言及翻译注意事项 | Language and Translation Notice
+
+本协议必须以中文原文作为概念理解与运算依据，不得以其他语言的译本替代中文原文进行理解与运算。
+
+翻译可能导致概念偏移、概念间运算关系失真及约束条件变化，进而影响整个协议的运算。
+
+协议不限制输入材料及运算结果的输出语言，但对协议本身的理解与运算必须基于中文原文。
+
+---
+
+The original Chinese text must serve as the basis for conceptual understanding and computation under this protocol. Translations into other languages must not replace the original Chinese text for understanding or computation.
+
+Translation may cause conceptual shifts, distort computational relationships between concepts, and alter constraints, thereby affecting the operation of the entire protocol.
+
+This protocol imposes no restrictions on the language of input materials or computational outputs. However, the understanding and application of the protocol itself must be based on the original Chinese text.
+
+## 第一次测试总结
+
+2026 年 11 月 30 日，首次配对测试在同一款 Qwen2.5-1.5B-Instruct（Q4_K_M 量化）上比较三种提示。协议组同时加载原型 0.1 中文正文和当日《原点学式子及概念修正》全文。公开题从 XCOPA、BBH、GSM8K 和 BBQ 各抽取 20 道。另设六个中文情境，每个情境含一道首问和三个独立补料分支。
+
+| 题目 | 常规提示 | 通用审题提示 | 协议与概念修正 |
+| --- | ---: | ---: | ---: |
+| 公开基准抽样，80 题 | 35/80 | 29/80 | 37/80 |
+| 自拟补料情境，24 项 | 9/24 | 14/24 | 13/24 |
+
+在公开题上，协议组与常规组有 24 道答案不同。6 道由错转对，4 道由对转错，另有 14 道换成了另一个错误答案。协议组净多答对 2 道，正确率差为 2.5 个百分点，95% 配对自助区间为 −5 至 +10 个百分点。
+
+在六个情境的首问中，协议组有 5 次在缺少关键事实时正确保留了判断。随后只补入无关材料时，6 个分支中仅 1 个继续正确保留判断。这项差异可以用来检验模型能否记住上次「止」在哪个具体条件上。主测试的 312 份答卷，加上复用其中 44 项比较「逐项检查」与「联动检查」的 88 份答卷，合计 400 份。以上结果限于本次模型、样本和答卷格式。
+
+同日随后开展的第 9 条专项复测沿用这 24 个情境题项。原协议组答对 13 项，追加候选说明后答对 14 项。该轮四组共 96 份答卷，单独计数。[第 9 条复测记录与逐题数据](experiments/2026-11-30-judgment-attribution/README.md)
+
 ## 用处 | Potential Applications
 
 本协议可用于尝试以下类型的 AI 运算：
@@ -36,8 +67,6 @@
 ## 当前状态
 
 本仓库提供自然语言协议，不包含可执行引擎、API、SDK、经过验证的形式化算法或模型权重。尚未提供独立性能验证或跨模型一致性证明。协议所产生的任何判断，均不得免于可校。
-
-2026 年 11 月 30 日的判断归属复测记录了第 9 条在六个情境中的执行情况，附逐题答卷和评分脚本。[复测记录与数据](experiments/2026-11-30-judgment-attribution/README.md)
 
 ## 调用与引用
 
