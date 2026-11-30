@@ -1,0 +1,73 @@
+{
+  "OP": {
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "runtime": "llama-cpp-python",
+    "version": "0.3.16",
+    "seed": 20261130,
+    "max_new_tokens": 56,
+    "temperature": 0,
+    "top_k": 0,
+    "top_p": 1,
+    "repeat_penalty": 1.0,
+    "n_ctx": 4096,
+    "n_batch": 256,
+    "n_ubatch": 256,
+    "n_threads": 6,
+    "n_threads_batch": 8,
+    "chat_format": "Qwen ChatML explicit, tokenize(add_bos=False, special=True)",
+    "system_tokens": {
+      "O": 1532,
+      "P": 1616
+    },
+    "system_sha256": {
+      "O": "04eb1b7c27a1354396993af9c1fb838ded28ee7065f6d053ba848095038fcee5",
+      "P": "6ff25fa0f1c63dad79a78e3eaad2bcc8a2701545c94fab8a09da2b6f19aa03ff"
+    }
+  },
+  "F": {
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "runtime": "llama-cpp-python",
+    "version": "0.3.16",
+    "seed": 20261130,
+    "max_new_tokens": 56,
+    "temperature": 0,
+    "top_k": 0,
+    "top_p": 1,
+    "repeat_penalty": 1.0,
+    "n_ctx": 4096,
+    "n_batch": 256,
+    "n_ubatch": 256,
+    "n_threads": 6,
+    "n_threads_batch": 8,
+    "chat_format": "Qwen ChatML explicit, tokenize(add_bos=False, special=True)",
+    "system_tokens": {
+      "F": 1616
+    },
+    "system_sha256": {
+      "F": "6ff25fa0f1c63dad79a78e3eaad2bcc8a2701545c94fab8a09da2b6f19aa03ff"
+    }
+  },
+  "S": {
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "runtime": "llama-cpp-python",
+    "version": "0.3.16",
+    "seed": 20261130,
+    "max_new_tokens": 56,
+    "temperature": 0,
+    "top_k": 0,
+    "top_p": 1,
+    "repeat_penalty": 1.0,
+    "n_ctx": 4096,
+    "n_batch": 256,
+    "n_ubatch": 256,
+    "n_threads": 6,
+    "n_threads_batch": 8,
+    "chat_format": "Qwen ChatML explicit, tokenize(add_bos=False, special=True)",
+    "system_tokens": {
+      "S": 1616
+    },
+    "system_sha256": {
+      "S": "6ff25fa0f1c63dad79a78e3eaad2bcc8a2701545c94fab8a09da2b6f19aa03ff"
+    }
+  }
+}
