@@ -1,16 +1,17 @@
 # 原点学 AI 运算协议 | Origin Theory AI Protocol
 
-**原型 0.1 · 自然语言运算协议**
+**原型 0.2 · 自然语言运算协议**
 
 本仓库收录原点学 AI 运算协议的版本文本，供阅读、检验及在明确调用条件下开展原型测试。
 
 原点 = 主体 = 存在 = 可校 = 文明
 
-五端不作为数学意义上的数值等同，而作为相互限权的整体操作结构。
+五端不作为数学意义上的数值等同，而作为相互联动的整体操作结构。任意一端进入运算，即进入五端的整体联动运算。
 
 ## 协议正文
 
-- [原型 0.1（简体中文）](protocols/0.1/protocol.zh-CN.md)
+- [原型 0.2（简体中文，当前版本）](protocols/0.2/protocol.zh-CN.md)
+- [原型 0.1（简体中文，历史版本）](protocols/0.1/protocol.zh-CN.md)
 - [版本与入口元数据](manifest.json)
 - [版本记录](CHANGELOG.md)
 - [调用及第三方实现说明](USAGE.md)
@@ -33,6 +34,21 @@ The original Chinese text must serve as the basis for conceptual understanding a
 Translation may cause conceptual shifts, distort computational relationships between concepts, and alter constraints, thereby affecting the operation of the entire protocol.
 
 This protocol imposes no restrictions on the language of input materials or computational outputs. However, the understanding and application of the protocol itself must be based on the original Chinese text.
+
+## 原型 0.2 配对测试
+
+2026 年 12 月 1 日，在固定模型权重、题目和答卷格式的条件下，比较常规提示、通用审题提示和原型 0.2 中文全文。实验共 137 个不同题项、531 份答卷，主模型为 Qwen2.5-1.5B-Instruct，并以同家族的 0.5B 模型复核部分题目。
+
+| 主模型测试 | 常规提示 | 原型 0.2 |
+| --- | ---: | ---: |
+| 原抽公开题 | 35/80 | 36/80 |
+| 另抽公开题 | 6/16 | 5/16 |
+| 六个中文情境，各含首问及三个补料分支 | 9/24 | 12/24 |
+| 九份开放答卷达到的预设条件 | 8/27 | 17/27 |
+
+主模型在两批共 96 道公开题上，两种提示均答对 41 道。0.2 能改变当次作答。在六个补足肯定证据的分支中，0.2 全部答对。在六个只补入无关材料的分支中，模型均未能继续保留判断。撤除协议并清空上下文后，复测的八份答卷逐字回到首次常规作答。开放题由单一 AI 审读，通用审题提示也达到 16/27 个条件。
+
+[实验结论、逐题数据与复现材料](experiments/2026-12-01-protocol-0.2/README.md)
 
 ## 第一次测试总结
 
@@ -76,7 +92,7 @@ This protocol imposes no restrictions on the language of input materials or comp
 
 ## 备注 | Remarks
 
-1. 本协议为原点学 AI 运算协议的初始原型，仅涉及原点学最简化的运算结构。
+1. 本协议为原点学 AI 运算协议的自然语言原型，仅涉及原点学最简化的运算结构。
 2. 本协议不以替代现实主体的判断、选择及责任为目的。
 3. 本协议约束的是 AI 运算过程，而非现实主体的行为。
 4. 本协议不限定使用者身份、研究领域及技术实现方式，但任何具体应用均须接受可校。
@@ -89,7 +105,7 @@ This protocol imposes no restrictions on the language of input materials or comp
 
 ## English overview (informative)
 
-Origin Theory AI Protocol, Prototype 0.1, is a natural-language reasoning protocol that uses a five-part mutually constraining operational structure. Its aim is to make premises, subjects, relationships, costs, boundaries and judgments open to examination and revision, rather than to replace real-world decision-makers.
+Origin Theory AI Protocol, Prototype 0.2, is a natural-language reasoning protocol. It describes how the five concepts operate together as an event unfolds. Its aim is to make premises, subjects, relationships, costs, boundaries and judgments open to examination and revision, rather than to replace real-world decision-makers.
 
 The Simplified Chinese protocol is the reference text. This repository is a specification prototype, not a runnable engine or a validated AI architecture. Use the complete, version-pinned document for experiments; distinguish original text, derivative interpretations and third-party implementations. No performance or conformance claim is made.
 

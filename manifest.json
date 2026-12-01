@@ -1,12 +1,12 @@
 {
   "name": "原点学 AI 运算协议",
   "english_name": "Origin Theory AI Protocol",
-  "version": "0.1",
+  "version": "0.2",
   "status": "prototype",
   "artifact_type": "natural-language-protocol",
   "reference_language": "zh-CN",
-  "protocol_path": "protocols/0.1/protocol.zh-CN.md",
-  "protocol_sha256": "3ffe157dad25513f7387c1db2fafa55fe5b7dadaad5958c79b98d031b8b7af75",
+  "protocol_path": "protocols/0.2/protocol.zh-CN.md",
+  "protocol_sha256": "f462cc22ad08464759e3fc0bd19d4e9b745c39efb4b5c6e64329f41a1c115280",
   "usage_path": "USAGE.md",
   "example_paths": [
     "examples/stop-and-resume.zh-CN.md"
