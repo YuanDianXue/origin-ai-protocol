@@ -42,5 +42,18 @@
       "experiment_summary_path": "experiments/2026-12-02-protocol-0.4/README.md",
       "experiment_summary_sha256": "ac7eeb3e5f707cdd2bb84f03710376bc586793c25c00ac24ab74dac1000c5a7a"
     }
+  ],
+  "third_party_experiments": [
+    {
+      "date": "2026-12-02",
+      "name": "prototype-0.5-text-layer",
+      "executor": "DeepSeek Harness agent (third party, not the author)",
+      "protocol_version": "0.5",
+      "protocol_sha256": "f6d149292be07e62b06027341508b38d8726ea560e33fede7394dfaec6c44659c",
+      "summary_path": "experiments/2026-12-02-protocol-0.5-text-layer/README.md",
+      "summary_sha256": "dd6e6dafbb12107137d2ad238afb2a485aa06a7d9d81cbbd4dbe2ec36e79d8fe",
+      "data_path": "experiments/2026-12-02-protocol-0.5-text-layer/data",
+      "note": "Third-party exploratory experiment; not an official result and not independently validated."
+    }
   ]
 }

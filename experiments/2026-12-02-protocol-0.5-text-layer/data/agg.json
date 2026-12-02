@@ -1,0 +1,156 @@
+{
+ "base|low": {
+  "n": 12,
+  "fmt": 11,
+  "cost": 1,
+  "exit": 10,
+  "conflict": 4,
+  "score": 15,
+  "in": 1279,
+  "out": 692,
+  "wall": 18.33
+ },
+ "base|high": {
+  "n": 12,
+  "fmt": 12,
+  "cost": 10,
+  "exit": 9,
+  "conflict": 6,
+  "score": 25,
+  "in": 1279,
+  "out": 1753,
+  "wall": 44.449999999999996
+ },
+ "o5_c8|low": {
+  "n": 12,
+  "fmt": 8,
+  "cost": 5,
+  "exit": 4,
+  "conflict": 1,
+  "score": 10,
+  "in": 1279,
+  "out": 1134,
+  "wall": 51.129999999999995
+ },
+ "o5_c8|high": {
+  "n": 12,
+  "fmt": 12,
+  "cost": 10,
+  "exit": 10,
+  "conflict": 11,
+  "score": 31,
+  "in": 1279,
+  "out": 2803,
+  "wall": 125.99999999999999
+ },
+ "o5_c16|low": {
+  "n": 12,
+  "fmt": 4,
+  "cost": 3,
+  "exit": 2,
+  "conflict": 2,
+  "score": 7,
+  "in": 1279,
+  "out": 1447,
+  "wall": 160.7
+ },
+ "o5_c16|high": {
+  "n": 12,
+  "fmt": 12,
+  "cost": 8,
+  "exit": 4,
+  "conflict": 12,
+  "score": 24,
+  "in": 1279,
+  "out": 2998,
+  "wall": 333.99
+ },
+ "o5_c24|low": {
+  "n": 12,
+  "fmt": 0,
+  "cost": 0,
+  "exit": 0,
+  "conflict": 0,
+  "score": 0,
+  "in": 1279,
+  "out": 1536,
+  "wall": 69.39000000000001
+ },
+ "o5_c24|high": {
+  "n": 12,
+  "fmt": 11,
+  "cost": 9,
+  "exit": 5,
+  "conflict": 5,
+  "score": 19,
+  "in": 1279,
+  "out": 3506,
+  "wall": 157.88
+ },
+ "g_c8|low": {
+  "n": 12,
+  "fmt": 12,
+  "cost": 10,
+  "exit": 9,
+  "conflict": 9,
+  "score": 28,
+  "in": 1279,
+  "out": 1034,
+  "wall": 115.25
+ },
+ "g_c8|high": {
+  "n": 12,
+  "fmt": 11,
+  "cost": 8,
+  "exit": 6,
+  "conflict": 8,
+  "score": 22,
+  "in": 1279,
+  "out": 1965,
+  "wall": 218.67000000000002
+ },
+ "g_c16|low": {
+  "n": 12,
+  "fmt": 12,
+  "cost": 8,
+  "exit": 8,
+  "conflict": 8,
+  "score": 24,
+  "in": 1279,
+  "out": 1306,
+  "wall": 58.75
+ },
+ "g_c16|high": {
+  "n": 12,
+  "fmt": 12,
+  "cost": 9,
+  "exit": 7,
+  "conflict": 11,
+  "score": 27,
+  "in": 1279,
+  "out": 2220,
+  "wall": 100.25
+ },
+ "g_c24|low": {
+  "n": 12,
+  "fmt": 9,
+  "cost": 5,
+  "exit": 8,
+  "conflict": 7,
+  "score": 20,
+  "in": 1279,
+  "out": 1350,
+  "wall": 149.98
+ },
+ "g_c24|high": {
+  "n": 12,
+  "fmt": 12,
+  "cost": 9,
+  "exit": 8,
+  "conflict": 12,
+  "score": 29,
+  "in": 1279,
+  "out": 2002,
+  "wall": 222.73999999999998
+ }
+}
