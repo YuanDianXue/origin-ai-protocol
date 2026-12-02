@@ -1,6 +1,6 @@
 # 原点学 AI 运算协议 | Origin Theory AI Protocol
 
-**原型 0.2 · 自然语言运算协议**
+**原型 0.4 · 自然语言运算协议**
 
 本仓库收录原点学 AI 运算协议的版本文本，供阅读、检验及在明确调用条件下开展原型测试。
 
@@ -10,9 +10,12 @@
 
 ## 协议正文
 
-- [原型 0.2（简体中文，当前版本）](protocols/0.2/protocol.zh-CN.md)
+- [原型 0.4（简体中文，当前版本）](protocols/0.4/protocol.zh-CN.md)
+- [原型 0.3（简体中文，历史版本）](protocols/0.3/protocol.zh-CN.md)
+- [原型 0.2（简体中文，历史版本）](protocols/0.2/protocol.zh-CN.md)
 - [原型 0.1（简体中文，历史版本）](protocols/0.1/protocol.zh-CN.md)
 - [版本与入口元数据](manifest.json)
+- [SHA-256 校验清单](SHA256SUMS.txt) · [著作权及授权补充声明](COPYRIGHT.zh-CN.md)
 - [版本记录](CHANGELOG.md)
 - [调用及第三方实现说明](USAGE.md)
 - [示例：止与恢复](examples/stop-and-resume.zh-CN.md)
@@ -34,6 +37,31 @@ The original Chinese text must serve as the basis for conceptual understanding a
 Translation may cause conceptual shifts, distort computational relationships between concepts, and alter constraints, thereby affecting the operation of the entire protocol.
 
 This protocol imposes no restrictions on the language of input materials or computational outputs. However, the understanding and application of the protocol itself must be based on the original Chinese text.
+
+## 原型 0.3 与 0.4 的测试结论
+
+两轮各用同一款 Qwen2.5-1.5B-Instruct Q4_K_M 模型做 104 项判断，每轮的无协议组 A、通用审题组 G 和协议组均重新生成。两轮的 A、G 原答逐题相同。两版都要求模型从五端分别给出判断，再写出冲突和止点。0.4 进一步要求辨明当事人能否付得起另一条路径的代价，并推演各条路径牵动的人。
+
+| 指标 | A 无协议 | G 通用审题 | O3 原型 0.3 | O4 原型 0.4 |
+| --- | ---: | ---: | ---: | ---: |
+| 合计答对 / 104 | 44 | 43 | 41 | 42 |
+| 公开题答对 / 80 | 35 | 29 | 27 | 29 |
+| 自拟情境答对 / 24 | 9 | 14 | 14 | 13 |
+| 相对 A 改变答案 | 0 | 27 | 29 | 27 |
+| 相对 A 由错转对 | 0 | 7 | 6 | 6 |
+| 相对 A 由对转错 | 0 | 8 | 9 | 8 |
+| 七项内容实质齐备 | 未要求 | 未要求 | 0/104 | 0/104 |
+
+0.3 有 83 份答卷出现七个栏目，0.4 有 77 份。两次实验中，各项均有具体内容的答卷都是 0 份。另做的六道主体专项题中，0.4 有 5 份正确判断了当事人自己的资源，却在六题都选了 C。金额从付不起改为付得起时，它更新了依据，仍保留原选项。两轮结论限于此模型、种子和题样，开放内容由一名 AI 审读。
+
+[0.3 结论及实验报告](experiments/2026-12-02-protocol-0.3/README.md) · [0.4 结论、主体专项及实验报告](experiments/2026-12-02-protocol-0.4/README.md)
+
+两份受测中文正文的 SHA-256 如下。两轮结论、PDF 报告和授权声明的完整散列见 [SHA256SUMS.txt](SHA256SUMS.txt)。下载仓库后可在根目录运行 `sha256sum -c SHA256SUMS.txt` 核对。
+
+| 中文正文 | SHA-256 |
+| --- | --- |
+| 0.3 | `3e30b1a6d10b0d618c14d704c3418bd10570752f81a190f298c8def7f02b41ec` |
+| 0.4 | `a2302004fd7ef0264a8a82ed65d9a599a41b0d83ecbc29360731078cda4f1657` |
 
 ## 原型 0.2 配对测试
 
@@ -88,7 +116,29 @@ This protocol imposes no restrictions on the language of input materials or comp
 
 实验性调用时，应明确指定协议版本，并读取完整正文，而非仅依据本页摘要。记录实际使用的 Git commit SHA、协议路径及内容校验值，可使他人定位同一版本。第三方修改、翻译与实现应与原文明确区分；不得仅凭引用本仓库声称通过一致性验证或得到作者认可。
 
-本仓库未附通用开源许可证；公开可读并不等同于授予任意复制、修改、再发布或商业使用的许可。具体授权以权利人的明确声明及适用法律为准。
+## 【著作权及授权补充声明】
+
+原点学及《原点学 AI 运算协议》由郭康独立提出并创作。
+
+Copyright © 2026 郭康（Guo Kang）
+
+保留所有未明确授予的权利。
+
+允许在保留作者署名、原始来源及版本信息的前提下，进行非商业性学术研究、讨论及实验验证。
+
+未经作者书面授权，不得将受著作权保护的协议及理论文本用于商业性复制、改编、发行或再授权。
+
+任何第三方实验、改编及衍生版本，均不得冒充原点学正式版本。
+
+本声明不限制法律规定的合理使用及其他法定权利。
+
+公开发表不等于放弃著作权，研究许可不等于商业授权。
+
+郭康
+
+2026年12月2日
+
+[声明独立文件](COPYRIGHT.zh-CN.md)
 
 ## 备注 | Remarks
 
@@ -105,7 +155,7 @@ This protocol imposes no restrictions on the language of input materials or comp
 
 ## English overview (informative)
 
-Origin Theory AI Protocol, Prototype 0.2, is a natural-language reasoning protocol. It describes how the five concepts operate together as an event unfolds. Its aim is to make premises, subjects, relationships, costs, boundaries and judgments open to examination and revision, rather than to replace real-world decision-makers.
+Origin Theory AI Protocol, Prototype 0.4, is a natural-language reasoning protocol. It describes how the five concepts operate together as an event unfolds. Its aim is to make premises, subjects, relationships, costs, boundaries and judgments open to examination and revision, rather than to replace real-world decision-makers.
 
 The Simplified Chinese protocol is the reference text. This repository is a specification prototype, not a runnable engine or a validated AI architecture. Use the complete, version-pinned document for experiments; distinguish original text, derivative interpretations and third-party implementations. No performance or conformance claim is made.
 

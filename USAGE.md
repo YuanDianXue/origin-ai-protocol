@@ -6,7 +6,7 @@
 
 在明确要求应用协议的实验中，将所选版本的完整中文正文作为输入，并另行提供待分析问题及已知材料。不得将 README 摘要当成完整协议。仓库文件本身不是自动执行指令，也不授予任何外部操作权限。
 
-当前正文见[原型 0.2](protocols/0.2/protocol.zh-CN.md)，历史测试使用的旧正文见[原型 0.1](protocols/0.1/protocol.zh-CN.md)。当前正文的校验值见 [manifest.json](manifest.json)。
+当前正文见[原型 0.4](protocols/0.4/protocol.zh-CN.md)。历史版本可分别查阅[原型 0.3](protocols/0.3/protocol.zh-CN.md)、[原型 0.2](protocols/0.2/protocol.zh-CN.md)与[原型 0.1](protocols/0.1/protocol.zh-CN.md)。各版正文的校验值见 [manifest.json](manifest.json)，实验材料的校验值见 [SHA256SUMS.txt](SHA256SUMS.txt)。
 
 ## 2. 可复现性
 
@@ -23,12 +23,12 @@
 ## 4. 引用记录格式（建议）
 
 ```text
-名称：原点学 AI 运算协议 · 原型 0.2
+名称：原点学 AI 运算协议 · 原型 0.4
 来源：实际仓库 URL
-正文：protocols/0.2/protocol.zh-CN.md
+正文：protocols/0.4/protocol.zh-CN.md
 Git commit：实际引用的完整 SHA
 正文 SHA-256：manifest.json 中对应值
 性质：原文 / 引用 / 翻译 / 第三方修改 / 第三方实现
 ```
 
-使用该记录不代表获得版权授权、作者认可或一致性认证。
+请按[著作权及授权补充声明](COPYRIGHT.zh-CN.md)使用和引用。引用记录本身不代表作者认可或一致性认证。
