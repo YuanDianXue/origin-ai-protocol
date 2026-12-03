@@ -8,35 +8,50 @@
 
 五端不作为数学意义上的数值等同，而作为相互联动的整体操作结构。任意一端进入运算，即进入五端的整体联动运算。
 
-## 协议正文
+## 研究目的 | Research Objectives
 
-- [原型 0.4（简体中文，当前版本）](protocols/0.4/protocol.zh-CN.md)
-- [原型 0.3（简体中文，历史版本）](protocols/0.3/protocol.zh-CN.md)
-- [原型 0.2（简体中文，历史版本）](protocols/0.2/protocol.zh-CN.md)
-- [原型 0.1（简体中文，历史版本）](protocols/0.1/protocol.zh-CN.md)
-- [版本与入口元数据](manifest.json)
-- [SHA-256 校验清单](SHA256SUMS.txt) · [著作权及授权补充声明](COPYRIGHT.zh-CN.md)
-- [版本记录](CHANGELOG.md)
-- [调用及第三方实现说明](USAGE.md)
-- [示例：止与恢复](examples/stop-and-resume.zh-CN.md)
+本仓库提供原点学最简化的自然语言运算协议及实验记录，目的在于展示原点学本身的研究价值与可能性，而非证明该协议已具备产品级可靠性。
 
-中文协议正文是本仓库的规范性参考文本。README、元数据、使用说明及示例不增加、替代或修改正文规则。该原型不代表原点学完整理论体系、运算能力及适用边界。
+1. **原点学能否使 AI 发现并计算此前没有计算的东西？** 包括信息、主体、条件及其相互联动关系。观察哪些内容进入运算、哪些关系发生变化、是否有依据，以及是否影响最终判断。
+2. **随着大量运算及有效运算经验的积累，AI 能否通过降低少算的不确定性，减少自身所需的算力？** 运算关系可以复用，运算内容不能预设，运算结果必须随式子各点的变化而变化。研究的是哪些运算必须进行、哪些可以省略，以及条件变化后哪些必须重新计算，而非仅压缩协议文本、缓存答案或摊薄调用成本。
 
-## 语言及翻译注意事项 | Language and Translation Notice
+第一项已有初步实例支持；第二项尚未验证。不预设技术实现方式，不以正确率或术语出现率作为唯一判据。
 
-本协议必须以中文原文作为概念理解与运算依据，不得以其他语言的译本替代中文原文进行理解与运算。
+## 阶段性研究结论 | Preliminary Findings
 
-翻译可能导致概念偏移、概念间运算关系失真及约束条件变化，进而影响整个协议的运算。
+**在不改变模型权重、不增加题面事实的条件下，仅通过原点学最简化的自然语言运算协议，AI 回答中纳入的信息、主体、条件及关系能够发生变化。**
 
-协议不限制输入材料及运算结果的输出语言，但对协议本身的理解与运算必须基于中文原文。
+下列结论是对现有实验输出的归纳，限于受测模型、材料及实验条件，不等同于对模型内部运算机制的直接观测或独立验证。
 
----
+| 阶段性结论 | 现有证据与边界 |
+| --- | --- |
+| 1. 运算范围发生变化 | 0.2 的九份开放答卷达到的预设条件由常规提示的 8/27 增至协议组的 17/27，通用审题组为 16/27；第三方文本层实验亦出现“谁承担、谁没有决定权”等内容。支持部分原先遗漏内容能够进入回答，但不证明效果为原点学独有。 |
+| 2. 判断及其依据发生变化 | 0.1 至 0.4 的配对记录中，既有由错转对，也有由对转错。相同题面可出现不同判断；变化本身不等于正确性提高。 |
+| 3. 联动执行尚不完整 | 0.4 主体专项题中，模型能够更新当事人资源的判断，却保留原选项；0.3 与 0.4 各 104 份协议组答卷均未达到七项内容实质齐备。识别、分栏与完整联动不能等同。 |
+| 4. 当次成本发生变化，长期算力方向未验证 | 第三方 0.5 文本层实验中，完整协议的平均总 token 为 3486.2，无提示为 866.0，一页清单为 1129.8。清单相较完整协议减少输入与总 token，但仍高于无提示；这不证明必要算力下降，也不证明有效运算经验已被积累或复用。 |
 
-The original Chinese text must serve as the basis for conceptual understanding and computation under this protocol. Translations into other languages must not replace the original Chinese text for understanding or computation.
+**研究边界：** 已观察到输出范围及判断变化，但尚未证明模型权重改变、底层运算机制改变、普遍正确率提升、完整联动稳定执行或长期必要算力下降。保留正负结果；第一项中获得的有效运算经验是第二项研究的基础。协议是供研究的自然语言原型，不是经验证的最终产品。
 
-Translation may cause conceptual shifts, distort computational relationships between concepts, and alter constraints, thereby affecting the operation of the entire protocol.
+## 作者工作环境 | Author's Working Environment
 
-This protocol imposes no restrictions on the language of input materials or computational outputs. However, the understanding and application of the protocol itself must be based on the original Chinese text.
+截至 2026 年 12 月 3 日，本仓库所载原型及阶段性研究成果，是作者在仅有一台个人游戏笔记本电脑，并借助 ChatGPT 与 DeepSeek 的工作模式开展研究、实验与分析的条件下形成的。具体实验所用模型、硬件及执行环境以各实验记录为准。此处描述作者的工作条件，不代表 AI 服务端计算亦在该笔记本上完成。
+
+As of December 3, 2026, the author developed the prototypes and preliminary research presented here using a single personal gaming laptop and the assistance of ChatGPT and DeepSeek in their work modes. Individual experiment records specify the models, hardware and execution environments used. This describes the author's working conditions; it does not imply that computation performed by AI services took place on the laptop.
+
+### Research objectives and preliminary findings (informative)
+
+1. Can Origin Theory help AI identify and compute previously overlooked information, subjects, conditions and relationships?
+2. As substantial computation and valid computational experience accumulate, can AI reduce its own necessary computational demand by reducing uncertainty about which computations may safely be omitted? This concerns reuse of computational relationships, not predetermined answers, prompt compression or amortization of invocation costs.
+
+**With model weights and the facts in the task material unchanged, the simplified natural-language protocol has been observed to change which information, subjects, conditions and relationships appear in AI responses.**
+
+Four preliminary observations: (1) changes in the scope of reasoning reflected in outputs; (2) changes in judgments, including both improvements and regressions; (3) incomplete propagation of identified changes into final judgments; and (4) changes in per-call token costs, without demonstrated long-term reduction in necessary computation.
+
+The first objective has preliminary case-level support; the second remains unverified. These observations do not establish unique superiority over generic prompts, internal computational changes, stable protocol execution or improved overall accuracy. No particular technical implementation is prescribed. The Chinese protocol remains the reference for conceptual understanding and computation.
+
+## 实验记录与复现材料 | Experiments and Reproducibility
+
+以下保留各轮实验的原始首页摘要、正负结果及复现入口。
 
 ## 原型 0.3 与 0.4 的测试结论
 
@@ -106,6 +121,36 @@ This protocol imposes no restrictions on the language of input materials or comp
 在六个情境的首问中，协议组有 5 次在缺少关键事实时正确保留了判断。随后只补入无关材料时，6 个分支中仅 1 个继续正确保留判断。这项差异可以用来检验模型能否记住上次「止」在哪个具体条件上。主测试的 312 份答卷，加上复用其中 44 项比较「逐项检查」与「联动检查」的 88 份答卷，合计 400 份。以上结果限于本次模型、样本和答卷格式。
 
 同日随后开展的第 9 条专项复测沿用这 24 个情境题项。原协议组答对 13 项，追加候选说明后答对 14 项。该轮四组共 96 份答卷，单独计数。[第 9 条复测记录与逐题数据](experiments/2026-11-30-judgment-attribution/README.md)
+
+## 协议正文
+
+- [原型 0.4（简体中文，当前版本）](protocols/0.4/protocol.zh-CN.md)
+- [原型 0.3（简体中文，历史版本）](protocols/0.3/protocol.zh-CN.md)
+- [原型 0.2（简体中文，历史版本）](protocols/0.2/protocol.zh-CN.md)
+- [原型 0.1（简体中文，历史版本）](protocols/0.1/protocol.zh-CN.md)
+- [版本与入口元数据](manifest.json)
+- [SHA-256 校验清单](SHA256SUMS.txt) · [著作权及授权补充声明](COPYRIGHT.zh-CN.md)
+- [版本记录](CHANGELOG.md)
+- [调用及第三方实现说明](USAGE.md)
+- [示例：止与恢复](examples/stop-and-resume.zh-CN.md)
+
+中文协议正文是本仓库的规范性参考文本。README、元数据、使用说明及示例不增加、替代或修改正文规则。该原型不代表原点学完整理论体系、运算能力及适用边界。
+
+## 语言及翻译注意事项 | Language and Translation Notice
+
+本协议必须以中文原文作为概念理解与运算依据，不得以其他语言的译本替代中文原文进行理解与运算。
+
+翻译可能导致概念偏移、概念间运算关系失真及约束条件变化，进而影响整个协议的运算。
+
+协议不限制输入材料及运算结果的输出语言，但对协议本身的理解与运算必须基于中文原文。
+
+---
+
+The original Chinese text must serve as the basis for conceptual understanding and computation under this protocol. Translations into other languages must not replace the original Chinese text for understanding or computation.
+
+Translation may cause conceptual shifts, distort computational relationships between concepts, and alter constraints, thereby affecting the operation of the entire protocol.
+
+This protocol imposes no restrictions on the language of input materials or computational outputs. However, the understanding and application of the protocol itself must be based on the original Chinese text.
 
 ## 用处 | Potential Applications
 
