@@ -8,6 +8,14 @@
 
 五端不作为数学意义上的数值等同，而作为相互联动的整体操作结构。任意一端进入运算，即进入五端的整体联动运算。
 
+## 联系方式 | Contact
+
+**电子邮箱 / Email:** [yuandianxue@outlook.com](mailto:yuandianxue@outlook.com)
+
+研究交流、实验反馈及合作咨询。
+
+For research inquiries, experimental feedback and collaboration inquiries.
+
 ## 研究目的 | Research Objectives
 
 本仓库提供原点学最简化的自然语言运算协议及实验记录，目的在于展示原点学本身的研究价值与可能性，而非证明该协议已具备产品级可靠性。
