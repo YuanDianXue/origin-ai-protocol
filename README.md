@@ -8,6 +8,29 @@
 
 五端不作为数学意义上的数值等同，而作为相互联动的整体操作结构。任意一端进入运算，即进入五端的整体联动运算。
 
+## 2026-12-03 关键研究发现 | Cross-task reasoning relation reuse
+
+**从未遇到过的任务，可以包含此前已经正确处理过的运算关系。运算关系可以作为独立于完整任务的经验积累与候选复用单位。**
+
+**Previously unseen tasks can contain reasoning relations correctly handled in earlier tasks. Reasoning relations can be studied as candidate units of experience accumulation and reuse independently of whole tasks.**
+
+基于 0.1—0.5 封存实验材料，ChatGPT 与 DeepSeek 采用不同关系编码及相反迁移方向开展二次分析：
+
+| 研究结果 / Finding | 数据 / Evidence |
+| --- | --- |
+| 历史任务向新任务迁移 / Chronological transfer | ChatGPT：63 个不同自拟题项，合并为 15 个旧情境家族与 16 个新情境；粗、中、细粒度候选覆盖率分别为 83.9%（26/31）、68.4%（26/38）、51.1%（23/45）。 |
+| 跨领域、跨格式迁移 / Cross-domain and cross-format transfer | DeepSeek：16 道开放情境归纳 15 种关系、62 次出现；在未参与归纳的 6 个基础情境、17 道选项式分支题中，冻结词表覆盖 43/49 次关系出现（87.8%），仅新增 2 种关系。 |
+| 关系与组合 / Relations and combinations | ChatGPT 细粒度下，13/16 新情境至少有一项旧关系，4/16 全部关系曾分别出现，仅 2/16 全部关系曾共同出现。 |
+| 长期成本 / Long-term cost | 条件性数学模型表明，安全复用真正避免的重算成本若超过额外识别、核验、失效更新及联动成本，可产生长期净收益。尚无实测算力降幅。 |
+
+**研究意义：** 任务、领域与提问格式改变后，部分运算关系仍可保持可指认的结构。原点学提出进一步研究元运算结构——**原点＝主体＝存在＝可校＝文明**——能否生成、组织及校准具体关系，并降低寻找有效运算路径的成本，而非仅复用答案或相似任务。
+
+**Research implication:** The results motivate studying reusable reasoning structures across tasks, domains and formats, and testing the five-part Origin Theory structure as a candidate meta-reasoning framework for discovering, organizing and revising relations. This is a research hypothesis, not a validated architecture.
+
+**证据边界 / Evidence limits:** 两条分析共享部分原始材料，是双路径交叉分析而非独立实验复现。覆盖率为材料编码层候选覆盖率，不是模型安全复用率或算力节省率；词表、样本与粒度不同，不合并为总体估计。模型实际经验积累、硬件收益、元运算生成能力及相对于通用审题的优势尚未验证。
+
+**完整报告与数据 / Reports and data:** [研究专题与英文摘要](research/2026-12-03-relation-reuse/README.md) · [ChatGPT 报告](research/2026-12-03-relation-reuse/01-chatgpt-relation-reuse.html) · [DeepSeek 报告](research/2026-12-03-relation-reuse/02-deepseek-relation-reuse.md) · [双路径交叉报告](research/2026-12-03-relation-reuse/03-cross-analysis.md) · [63 题任务—关系矩阵 CSV](research/2026-12-03-relation-reuse/task-relation-matrix.csv)
+
 ## 联系方式 | Contact
 
 **电子邮箱 / Email:** [yuandianxue@outlook.com](mailto:yuandianxue@outlook.com)
@@ -23,13 +46,13 @@ For research inquiries, experimental feedback and collaboration inquiries.
 1. **原点学能否使 AI 发现并计算此前没有计算的东西？** 包括信息、主体、条件及其相互联动关系。观察哪些内容进入运算、哪些关系发生变化、是否有依据，以及是否影响最终判断。
 2. **随着大量运算及有效运算经验的积累，AI 能否通过降低少算的不确定性，减少自身所需的算力？** 运算关系可以复用，运算内容不能预设，运算结果必须随式子各点的变化而变化。研究的是哪些运算必须进行、哪些可以省略，以及条件变化后哪些必须重新计算，而非仅压缩协议文本、缓存答案或摊薄调用成本。
 
-第一项已有初步实例支持；第二项尚未验证。不预设技术实现方式，不以正确率或术语出现率作为唯一判据。
+第一项已有初步实例支持；第二项已获得关系级候选复用的材料编码证据及条件性成本模型，实际模型复用和长期算力收益尚未验证。不预设技术实现方式，不以正确率或术语出现率作为唯一判据。
 
 ## 阶段性研究结论 | Preliminary Findings
 
 **在不改变模型权重、不增加题面事实的条件下，仅通过原点学最简化的自然语言运算协议，AI 回答中纳入的信息、主体、条件及关系能够发生变化。**
 
-前四项是对现有实验输出的归纳，第五项是基于上述现象的综合理论推论。实验证据限于受测模型、材料及实验条件，不等同于对模型内部运算机制的直接观测或独立验证。
+前四项是对现有实验输出的归纳，第五项是综合理论推论，第六项为两条二次材料编码路径的共同发现。实验证据限于受测模型、材料及实验条件，不等同于对模型内部运算机制的直接观测或独立验证。
 
 | 阶段性结论 | 现有证据与边界 |
 | --- | --- |
@@ -38,6 +61,7 @@ For research inquiries, experimental feedback and collaboration inquiries.
 | 3. 联动执行尚不完整 | 0.4 主体专项题中，模型能够更新当事人资源的判断，却保留原选项；0.3 与 0.4 各 104 份协议组答卷均未达到七项内容实质齐备。识别、分栏与完整联动不能等同。 |
 | 4. 当次成本发生变化，长期算力方向未验证 | 第三方 0.5 文本层实验中，完整协议的平均总 token 为 3486.2，无提示为 866.0，一页清单为 1129.8。清单相较完整协议减少输入与总 token，但仍高于无提示；这不证明必要算力下降，也不证明有效运算经验已被积累或复用。 |
 | 5. 运算范围与关系的变化已触及算力需求问题（综合推论） | 综合上述实验，AI 的回答不仅涉及求解问题，也涉及理解人类所提出的问题、主体及其条件。当原先遗漏的信息与关系进入运算时，既可能增加必要运算，也可能排除因误解、错误前提或错误关系判断而产生的不必要运算及后续纠正。由此可推导：若有效运算关系能够积累与复用，则有可能降低少算的不确定性，进而减少必要算力需求。此为基于现有实验现象的理论推论，不是已测得的净 token 或算力降幅；实际节省仍取决于新增运算成本与被排除运算成本的关系。 |
+| 6. 跨任务运算关系的候选复用（2026-12-03） | 两条二次分析均发现未见任务包含既有关系：ChatGPT 粗、中、细粒度覆盖率 83.9%、68.4%、51.1%；DeepSeek 冻结关系表跨格式覆盖 43/49（87.8%）。支持将关系作为独立候选复用单位；不证明模型实际复用或硬件收益。详见[交叉研究报告](research/2026-12-03-relation-reuse/03-cross-analysis.md)。 |
 
 **研究边界：** 已观察到输出范围及判断变化，但尚未证明模型权重改变、底层运算机制改变、普遍正确率提升、完整联动稳定执行或长期必要算力下降。保留正负结果；第一项中获得的有效运算经验是第二项研究的基础。协议是供研究的自然语言原型，不是经验证的最终产品。
 
@@ -56,7 +80,7 @@ As of December 3, 2026, the author developed the prototypes and preliminary rese
 
 Four preliminary observations and one theoretical inference: (1) changes in the scope of reasoning reflected in outputs; (2) changes in judgments, including both improvements and regressions; (3) incomplete propagation of identified changes into final judgments; (4) changes in per-call token costs, without demonstrated long-term reduction in necessary computation; and (5) a potential effect of changes in reasoning scope and relationships on computational demand. AI responses involve both solving problems and understanding the problems, subjects and conditions presented by humans. Incorporating previously overlooked information and relationships may add necessary computations while eliminating unnecessary computations and subsequent corrections arising from misunderstandings, incorrect premises or incorrect relational judgments. If valid computational relationships can be accumulated and reused, uncertainty about which computations may be omitted could decrease, potentially reducing necessary computational demand. This is a theoretical inference informed by the observed results, not a measured net reduction in tokens or compute; actual savings depend on the balance between added and avoided computation.
 
-The first objective has preliminary case-level support; the second remains unverified. These observations do not establish unique superiority over generic prompts, internal computational changes, stable protocol execution or improved overall accuracy. No particular technical implementation is prescribed. The Chinese protocol remains the reference for conceptual understanding and computation.
+The first objective has preliminary case-level support; secondary analyses now identify candidate relation-level reuse across tasks, and conditional cost models specify possible break-even conditions. Actual model reuse and long-term compute savings remain unverified. These observations do not establish unique superiority over generic prompts, internal computational changes, stable protocol execution or improved overall accuracy. No particular technical implementation is prescribed. The Chinese protocol remains the reference for conceptual understanding and computation.
 
 ## 实验记录与复现材料 | Experiments and Reproducibility
 
