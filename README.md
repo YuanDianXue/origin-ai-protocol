@@ -21,7 +21,7 @@
 
 **在不改变模型权重、不增加题面事实的条件下，仅通过原点学最简化的自然语言运算协议，AI 回答中纳入的信息、主体、条件及关系能够发生变化。**
 
-下列结论是对现有实验输出的归纳，限于受测模型、材料及实验条件，不等同于对模型内部运算机制的直接观测或独立验证。
+前四项是对现有实验输出的归纳，第五项是基于上述现象的综合理论推论。实验证据限于受测模型、材料及实验条件，不等同于对模型内部运算机制的直接观测或独立验证。
 
 | 阶段性结论 | 现有证据与边界 |
 | --- | --- |
@@ -29,6 +29,7 @@
 | 2. 判断及其依据发生变化 | 0.1 至 0.4 的配对记录中，既有由错转对，也有由对转错。相同题面可出现不同判断；变化本身不等于正确性提高。 |
 | 3. 联动执行尚不完整 | 0.4 主体专项题中，模型能够更新当事人资源的判断，却保留原选项；0.3 与 0.4 各 104 份协议组答卷均未达到七项内容实质齐备。识别、分栏与完整联动不能等同。 |
 | 4. 当次成本发生变化，长期算力方向未验证 | 第三方 0.5 文本层实验中，完整协议的平均总 token 为 3486.2，无提示为 866.0，一页清单为 1129.8。清单相较完整协议减少输入与总 token，但仍高于无提示；这不证明必要算力下降，也不证明有效运算经验已被积累或复用。 |
+| 5. 运算范围与关系的变化已触及算力需求问题（综合推论） | 综合上述实验，AI 的回答不仅涉及求解问题，也涉及理解人类所提出的问题、主体及其条件。当原先遗漏的信息与关系进入运算时，既可能增加必要运算，也可能排除因误解、错误前提或错误关系判断而产生的不必要运算及后续纠正。由此可推导：若有效运算关系能够积累与复用，则有可能降低少算的不确定性，进而减少必要算力需求。此为基于现有实验现象的理论推论，不是已测得的净 token 或算力降幅；实际节省仍取决于新增运算成本与被排除运算成本的关系。 |
 
 **研究边界：** 已观察到输出范围及判断变化，但尚未证明模型权重改变、底层运算机制改变、普遍正确率提升、完整联动稳定执行或长期必要算力下降。保留正负结果；第一项中获得的有效运算经验是第二项研究的基础。协议是供研究的自然语言原型，不是经验证的最终产品。
 
@@ -45,7 +46,7 @@ As of December 3, 2026, the author developed the prototypes and preliminary rese
 
 **With model weights and the facts in the task material unchanged, the simplified natural-language protocol has been observed to change which information, subjects, conditions and relationships appear in AI responses.**
 
-Four preliminary observations: (1) changes in the scope of reasoning reflected in outputs; (2) changes in judgments, including both improvements and regressions; (3) incomplete propagation of identified changes into final judgments; and (4) changes in per-call token costs, without demonstrated long-term reduction in necessary computation.
+Four preliminary observations and one theoretical inference: (1) changes in the scope of reasoning reflected in outputs; (2) changes in judgments, including both improvements and regressions; (3) incomplete propagation of identified changes into final judgments; (4) changes in per-call token costs, without demonstrated long-term reduction in necessary computation; and (5) a potential effect of changes in reasoning scope and relationships on computational demand. AI responses involve both solving problems and understanding the problems, subjects and conditions presented by humans. Incorporating previously overlooked information and relationships may add necessary computations while eliminating unnecessary computations and subsequent corrections arising from misunderstandings, incorrect premises or incorrect relational judgments. If valid computational relationships can be accumulated and reused, uncertainty about which computations may be omitted could decrease, potentially reducing necessary computational demand. This is a theoretical inference informed by the observed results, not a measured net reduction in tokens or compute; actual savings depend on the balance between added and avoided computation.
 
 The first objective has preliminary case-level support; the second remains unverified. These observations do not establish unique superiority over generic prompts, internal computational changes, stable protocol execution or improved overall accuracy. No particular technical implementation is prescribed. The Chinese protocol remains the reference for conceptual understanding and computation.
 
