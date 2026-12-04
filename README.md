@@ -2,7 +2,7 @@
 
 **从计算现实到判断现实 · From computing given premises to judging the current situation**
 
-截至 2026 年 12 月 4 日｜研究阶段总结｜研发 0.1—0.6，公开协议正文截至 0.4  
+截至 2026 年 12 月 4 日｜研究阶段总结｜研发 0.1—0.6，公开协议正文截至 0.5  
 理论及协议原创：郭康（Guo Kang）｜研究协助与分析：ChatGPT、DeepSeek
 
 ## 核心研究命题 | Core research question
@@ -75,11 +75,12 @@
 
 原点＝主体＝存在＝可校＝文明。五端不是数值等同。本仓库为自然语言研究原型，并非经验证的可执行引擎、SDK、模型权重或产品。
 
-- [0.4 中文正文（当前公开版本）](protocols/0.4/protocol.zh-CN.md)
+- [0.5 中文正文（当前公开版本，12月2日 ChatGPT 封存实验实际受测文本）](protocols/0.5/protocol.zh-CN.md)
+- [0.4 中文正文（历史版本）](protocols/0.4/protocol.zh-CN.md)
 - [0.3](protocols/0.3/protocol.zh-CN.md) · [0.2](protocols/0.2/protocol.zh-CN.md) · [0.1](protocols/0.1/protocol.zh-CN.md)
 - [版本记录](CHANGELOG.md) · [元数据](manifest.json) · [校验清单](SHA256SUMS.txt) · [调用说明](USAGE.md) · [示例](examples/stop-and-resume.zh-CN.md)
 
-0.5 已公开部分实验材料；0.6 仅展示实验观察及汇总结果，正文暂不公开。此后阶段保持协议版本稳定，优先研究模型理解、执行和独立功能价值。本次更新不修改协议正文，不披露未公开理论、底层实现逻辑或未完成实验方案。
+0.5 已公开上述受测正文及部分实验材料；第三方文本层实验使用的另一份 0.5 文本校验值不同，不与本次公开正文混同；0.6 仅展示实验观察及汇总结果，正文暂不公开。此后阶段保持协议版本稳定，优先研究模型理解、执行和独立功能价值。本次更新不修改协议正文，不披露未公开理论、底层实现逻辑或未完成实验方案。
 
 ### 语言及翻译注意事项 | Language and Translation Notice
 
