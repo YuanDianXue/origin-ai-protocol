@@ -64,6 +64,8 @@
 
 ## 证据与历史档案 | Evidence and historical records
 
+- [2026-12-04 首页历史快照（更新前完整研究摘要）](README.history-2026-12-04.md)：保留 0.1—0.5 各轮原始首页实验摘要、逐组数据、成本记录和当时的研究定位；仅供历史查阅，当前版本及研究结论以本页与最终报告为准。 / Historical README snapshot (before the current update; not the current version notice).
+
 - [2026-12-04 阶段性公开研究证据、原发布报告及证据包](research/2026-12-04-public-evidence/README.md)
 - [2026-12-03 跨任务运算关系研究](research/2026-12-03-relation-reuse/README.md) · [双路径交叉报告](research/2026-12-03-relation-reuse/03-cross-analysis.md) · [任务—关系矩阵](research/2026-12-03-relation-reuse/task-relation-matrix.csv)
 - [0.5 第三方文本层实验](experiments/2026-12-02-protocol-0.5-text-layer/README.md)
