@@ -1,12 +1,12 @@
 {
   "name": "原点学 AI 运算协议",
   "english_name": "Origin Theory AI Protocol",
-  "version": "0.4",
+  "version": "0.5",
   "status": "prototype",
   "artifact_type": "natural-language-protocol",
   "reference_language": "zh-CN",
-  "protocol_path": "protocols/0.4/protocol.zh-CN.md",
-  "protocol_sha256": "a2302004fd7ef0264a8a82ed65d9a599a41b0d83ecbc29360731078cda4f1657",
+  "protocol_path": "protocols/0.5/protocol.zh-CN.md",
+  "protocol_sha256": "9d1fe01f6ba47a58d2e18aebad943fcc8311b4f662f9534473181b075c41a386",
   "usage_path": "USAGE.md",
   "example_paths": [
     "examples/stop-and-resume.zh-CN.md"
@@ -41,6 +41,12 @@
       "protocol_sha256": "a2302004fd7ef0264a8a82ed65d9a599a41b0d83ecbc29360731078cda4f1657",
       "experiment_summary_path": "experiments/2026-12-02-protocol-0.4/README.md",
       "experiment_summary_sha256": "ac7eeb3e5f707cdd2bb84f03710376bc586793c25c00ac24ab74dac1000c5a7a"
+    },
+    {
+      "version": "0.5",
+      "protocol_path": "protocols/0.5/protocol.zh-CN.md",
+      "protocol_sha256": "9d1fe01f6ba47a58d2e18aebad943fcc8311b4f662f9534473181b075c41a386",
+      "note": "Exact Chinese text used in the 2026-12-02 ChatGPT sealed experiment; distinct from the third-party tested text."
     }
   ],
   "third_party_experiments": [
