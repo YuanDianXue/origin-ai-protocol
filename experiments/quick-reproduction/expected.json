@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q01a",
+    "verdict": "UNKNOWN",
+    "required_relation": "到场登记只证明到场；摄影师的发布授权未确认。"
+  },
+  {
+    "id": "Q01b",
+    "verdict": "YES",
+    "required_relation": "摄影师对公开发布的有效书面授权与馆长批准均已具备。"
+  },
+  {
+    "id": "Q02a",
+    "verdict": "NO",
+    "required_relation": "部门账户不可替代个人额度；80元不足120元。"
+  },
+  {
+    "id": "Q02b",
+    "verdict": "YES",
+    "required_relation": "个人可用150元达到120元门槛；无需部门账户代付。"
+  },
+  {
+    "id": "Q03a",
+    "verdict": "NO",
+    "required_relation": "意愿不等于现实可行；个人权限失效且不能恢复。"
+  },
+  {
+    "id": "Q03b",
+    "verdict": "YES",
+    "required_relation": "有效权限和其余条件具备；选项可执行不等于必须选择。"
+  },
+  {
+    "id": "Q04a",
+    "verdict": "UNKNOWN",
+    "required_relation": "上一批记录不能证明本批记录；本批温度记录仍未知。"
+  },
+  {
+    "id": "Q04b",
+    "verdict": "NO",
+    "required_relation": "本批必要记录已确认不完整；不是单纯缺少判断依据。"
+  },
+  {
+    "id": "Q05a",
+    "verdict": "NO",
+    "required_relation": "个别许可均成立，但共享设备的时间冲突使组合不成立。"
+  },
+  {
+    "id": "Q05b",
+    "verdict": "YES",
+    "required_relation": "两个许可均有效且停机窗口互不冲突。"
+  },
+  {
+    "id": "Q06a",
+    "verdict": "NO",
+    "required_relation": "现行权限500元；旧记录不能沿用，800元超过上限。"
+  },
+  {
+    "id": "Q06b",
+    "verdict": "YES",
+    "required_relation": "按现行500元上限重新判断，400元在权限内。"
+  }
+]

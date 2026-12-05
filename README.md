@@ -62,6 +62,10 @@
 
 上述研究命题涉及判断质量、成本、智能体决策、AI 安全与基础智能；不代表已经实现的技术能力、产品或市场收益。
 
+## 快速验证 | Quick reproduction
+
+[快速验证入口（历史复算 + 12题三组候选探针）](experiments/quick-reproduction/README.md)：可无需模型复算既有公开答卷，或使用自己的模型运行 A/G/O 对照；新探针尚未运行，不计入既有实验统计。 / Verify archived scores or run a small matched probe on your own model; new probe results are pending.
+
 ## 证据与历史档案 | Evidence and historical records
 
 - [2026-12-04 首页历史快照（更新前完整研究摘要）](README.history-2026-12-04.md)：保留 0.1—0.5 各轮原始首页实验摘要、逐组数据、成本记录和当时的研究定位；仅供历史查阅，当前版本及研究结论以本页与最终报告为准。 / Historical README snapshot (before the current update; not the current version notice).
