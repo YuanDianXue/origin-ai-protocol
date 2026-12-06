@@ -2,105 +2,60 @@
 
 **从计算现实到判断现实 · From computing given premises to judging the current situation**
 
-研究截至 2026 年 12 月 5 日｜研究阶段总结｜研发 0.1—0.6，公开协议正文截至 0.5  
-理论及协议原创：郭康（Guo Kang）｜研究协助与分析：ChatGPT、DeepSeek
+理论及协议原创：郭康（Guo Kang）｜研究协助与分析：ChatGPT、DeepSeek  
+研究截至 **2026 年 12 月 5 日**，公开协议正文截至 **0.5**。
+
+原点学是一套独立的元理论，AI 运算协议是它的第一次领域实践。协议把“原点＝主体＝存在＝可校＝文明”带入审题，五端相互联动、相互限权。**面对同一份材料，AI 如何判断眼前是什么情况、哪些关系值得计算？新发现的事实会改变它最后的决定吗？**
+
+[六页公开报告（PDF）](research/2026-12-05-stage-results/report.zh-CN.pdf) · [五组正反案例与原答](research/2026-12-05-stage-results/cases.md) · [证据与数据目录](research/2026-12-05-stage-results/evidence.md) · [0.5 中文协议](protocols/0.5/protocol.zh-CN.md)
 
 ## 核心研究命题 | Core research question
 
-**AI 能否从底层判断什么构成当前的现实情况，并依据现实情况确定有效运算范围，而不是直接对给定的现实描述进行计算？**
-
-**Can AI determine what constitutes the current situation, and what reasoning is warranted by it, rather than merely computing from given premises?**
-
-原点学 AI 运算协议来源于原点学元理论，并非为替代现有模型的全部运算而建立。研究范围包括现实情况判断、全局关系判断、有效运算范围、有效经验积累、运算经济性及潜在 AI 安全价值。
-
-在不改变模型权重及题面事实的条件下，现有对照已观察到协议能改变部分进入判断的现实条件、运算关系和最终结论，既有改善，也有退步。这是行为层面的实验观察，不代表已实现底层架构改造。
+| 研究命题 | 目前的证据 |
+|---|---|
+| AI 能否看到此前没有纳入运算的信息、角度和关系？ | 0.2 的 9 个开放题项共有 27 条核查条件。协议组比通用审题组多识别 4 条有据条件，同时漏掉了通用组已识别的 3 条。 |
+| 运算本身有无可以归纳、积累的经验？ | 从 16 个情境归纳出的 15 类关系，在另 6 个情境的 17 个分支中覆盖了 43/49 次关系出现。这个比例衡量题面需要的检查。真实复用实验中，两个经验组各自的库到最后都只有最初的那张经验卡。 |
+| 有了新事实和历史经验，AI 能否形成处理它们的判断方式？ | 这项能力尚待验证。三层专项有两道目标经验题，两组可从答卷追溯到的历史调用均为 0/2。即使答法与旧经验相符，当期材料也足以解释这种答法。 |
 
 ## 2026-12-05｜阶段性成果公开版
 
-模型已经写出总量 1,850 和单价 420，却仍以“缺总量”停止结算。同一模型在常规条件下能算出 777,000 元。原点学在 AI 领域的这次实践，把“什么进入了判断”和“什么真正改变了决定”放在同一题里比较。
+**两条声轨的授权，都覆盖目标地区吗？** 在声轨题 B1 中，常规组与通用审题组先查录音设备的身份。两个协议条件在看到备选项前，都问了甲、乙两条声轨的授权是否覆盖目标地区。但在随后的签发决定中，拿到真实经验的协议组又把签发权归给了厂商美工，材料没有给出这项授权。[五个条件的首读原文](research/2026-12-05-stage-results/data/answer-texts.jsonl)
 
-| 研究命题 | 证据走到哪里 |
-|---|---|
-| 能否看到原先漏掉的信息、角度与关系？ | 同题对照观察到新增和丢失。0.2 开放题相对通用审题多出 4 条有据条件，同时丢失 3 条。 |
-| 运算中有没有可以积累的经验？ | 在 6 个留出情境、17 个分支里，已有关系分类覆盖 43/49 次出现。事后关系核验也找到了原本被整卷评分挡掉的有效局部。 |
-| 获得新事实与经验，能否形成与之相适应的判断方式？ | 已定位错停、无据归责和局部对而组合错等障碍。稳定的自主运用与判断内化仍待验证。 |
+**总量和单价都读到了，为什么还会停算？** 结算题 T3a 给出三段合计 1,850 立方米，每立方米 420 元。常规组算出 777,000 元。后续三层对照的两组都写出了总量和单价，又都沿用草稿中“缺总量”的前提而停算。在确实缺量、缺价的 T3b 中，同样两组都正确地停止估算。把这两题放在一起，才能判断一次“止”有没有依据。[逐题对照](research/2026-12-05-stage-results/data/three-level-outcomes.csv) · [题面与判读](research/2026-12-05-stage-results/cases.md)
 
-[公开报告（PDF）](research/2026-12-05-stage-results/report.zh-CN.pdf) · [研究成果与理论发展方向](research/2026-12-05-stage-results/README.md) · [成果总表](research/2026-12-05-stage-results/findings.csv) · [公开证据与数据目录](research/2026-12-05-stage-results/evidence.md) · [正反案例与原答](research/2026-12-05-stage-results/cases.md)
-
-原点学是一套独立的元理论，AI 协议是其第一次领域实践。0.1—0.5 五个终版封存包核到 1,717 条生成记录。现可查新增的 1,186 条逐条公开字段及原有 0.2 包中的 531 条。开放题评分、关系判定、阶段轨迹和第三方评测各按自己的单位列账。报告区分可直接复算的数据、事后判读与理论方向。
-
-## 2026-12-04｜阶段性研究成果（历史摘要）
-
-[截至 12 月 4 日的最终研究报告（Markdown）](research/2026-12-04-public-evidence/origin-ai-research-final-2026-12-04.md) · [此前发布的研究摘要与双模型公开证据包](research/2026-12-04-public-evidence/README.md)
-
-研究自 2026 年 11 月 26 日开始，约八天内形成六版研发文本。既有报告列示 1,883 次模型调用，其中 1,717 次为 0.1—0.5 封存实验；另有 490 条事后关系审读，不计入新增调用。调用数不是独立样本数；核验分层及统计边界见最终报告。
-
-| 研究发现 / Finding | 证据 / Evidence |
-|---|---|
-| 现实条件与运算范围可改变 / Reasoning scope | 0.2 条件覆盖 A 8/27、G 16/27、O 17/27。0.6 同题配对：16 道题中 8 道出现有据新增，另有 8 道出现无据新增；每题可有多项。 |
-| 运算关系与判断可改变 / Judgment changes | 0.6：5/16 关系变化，6/16 最终判断变化（4 正向、2 负向）。 |
-| 识别与判断脱节 / Recognition–judgment gap | 0.6 有 3 处典型反例；0.3、0.4 各 104 份协议组答卷七项实质齐备均为 0。 |
-| 局部与组合 / Local vs. joint validity | 84 份既有答卷中，40 份局部成立但相关组合错误或内冲突；29 份主要判断正确但局部错误或内冲突；3 份直接子项全对而组合仍错。 |
-| 跨任务关系 / Relation transfer | DeepSeek 材料编码：16 道情境归纳 15 种关系、62 次出现；留出 17 个分支、6 个情境，43/49 次出现被既有分类覆盖（87.8%）。 |
-| 经验积累 / Experience | 事后关系核验显示，完整答卷失分并不排除局部有效运算；候选经验数量可随核验单位改变。实际运行经验库未增长。 |
-
-以上观察不互斥，不能相加。84 份答卷为七组同题输出，含完全相同的 O-F/O-R 输出；不是 84 个独立样本。关系匹配覆盖率不等同于实际复用率或算力节省率。
-
-### 重要反向数据 | Negative evidence
-
-- 0.5 关系判定符合材料：A 12/16，G 12/16，O5 8/16；通用审题在若干指标上表现更好。
-- 两个复用组各自的合格安全复用为 0/1，已取回失效关系的明确检出为 0/2。
-- 高阶关系成立情况仍不稳定；具体分层数据、候选经验积累、实际计时及条件性成本研究均见最终报告。
-- 现有复用实现未获得质量与风险约束下的净成本收益；没有真实硬件算力或能耗节省的证据。
-
-### 评价层次 | Evaluation levels
-
-| 层次 | 研究对象 | 当前证据 |
-|---|---|---|
-| 一阶 / Change | 运算对象、关系及范围能否改变？ | 有对照观察。 |
-| 二阶 / Validity | 改变是否有材料依据、是否改善判断？ | 有正有负；整体优势未建立。 |
-| 三阶 / Benefit | 是否产生质量、经济性或安全方面的实际净收益？ | 已测复用方案未得净收益；其他能力须分别验证。 |
-
-## 未来研究方向 | Research agenda
-
-以下只展示研究命题及其潜在价值，不提供尚未公开的实现路径。
-
-- **现实情况判断 / Situation assessment**：判断当前现实，而不只是处理给定描述。
-- **全局判断 / Global judgment**：探索局部与整体共同成立的能力。
-- **有效运算范围 / Reasoning scope**：区分必要、无关及可避免重复的运算。
-- **动态场景适用性 / Context sensitivity**：现实条件变化后重新判断适用性。
-- **独立功能补充 / Complementary capabilities**：分别研究协议对现有模型的局部贡献及整体影响。
-- **有效经验与跨任务应用 / Valid experience and transfer**：研究关系级经验积累及安全复用。
-- **运算经济性 / Efficiency**：研究在质量和风险约束下的实际总成本。
-- **底层判断能力与 AI 安全 / Foundational reasoning and safety**：探索判断方式、现实约束与执行风险之间的关系。
-
-上述研究命题涉及判断质量、成本、智能体决策、AI 安全与基础智能；不代表已经实现的技术能力、产品或市场收益。
+**哪些发现经得起通用提示对照？** 0.5 的 16 个开放情境中，关系定性符合材料的题数，常规组和通用审题组均为 12 道，协议组为 8 道。另一次对 84 份答卷的事后审读中，40 份出现局部成立而相应组合出错或内冲突，29 份最终办理正确却有局部错误或内冲突。两项可以重叠。读者可以分别查到逐题评分与逐卷标记。[48 行开放题评分](research/2026-12-05-stage-results/data/open-ratings.csv) · [84 份逐卷指标](research/2026-12-05-stage-results/data/answer-flags.csv)
 
 ## 快速验证 | Quick reproduction
 
-[快速验证入口（历史复算 + 12题三组候选探针）](experiments/quick-reproduction/README.md)：可无需模型复算既有公开答卷，或使用自己的模型运行 A/G/O 对照；新探针尚未运行，不计入既有实验统计。 / Verify archived scores or run a small matched probe on your own model; new probe results are pending.
+| 想核查什么 | 可直接查看的材料 |
+|---|---|
+| 同一道题，不同组具体写了什么？ | 两道自拟题保留全部三组答卷，另有 7 个逐字原答字段。先读原题与各组回答，再对照原评分。[可读案例](research/2026-12-05-stage-results/cases.md) · [原答 JSONL](research/2026-12-05-stage-results/data/answer-texts.jsonl) |
+| 封存实验实际生成了多少条记录？ | 0.1—0.5 共 1,717 条生成记录。四版合计 1,186 条公开逐条字段，另 531 条在原 0.2 封存包中。同题跨组、跨版本会重复。[逐条测量](research/2026-12-05-stage-results/data/sealed-observations.csv) · [0.2 封存包](experiments/2026-12-01-protocol-0.2/reproduction.zip) |
+| 关系、判断与成本怎样核对？ | 490 项事后关系标签来自前述 84 份答卷。经验复用的七组耗时和质量单列。模型回答、审读标签和组均值各用各的分母。[关系标签](research/2026-12-05-stage-results/data/relation-ratings.csv) · [七组实测成本](research/2026-12-05-stage-results/data/reuse-costs.csv) |
+| 能否自行复算或试验？ | 历史复算入口可离线复核 96 份既有答卷，无需调用模型。另附 12 题三组候选探针，仓库尚未登记该探针的实测结果。[快速验证说明](experiments/quick-reproduction/README.md) |
+
+## 未来研究方向 | Research agenda
+
+已有答卷可以用来研究，什么条件应当改变决定，哪些局部判断能一起成立，哪些错误会从范围判断传到后续办理。候选关系会在陌生任务里重现。仍待检验的是，模型能否判断一条旧经验在当前的主体、权限和证据条件下是否适用。
+
+如果这种判断能随经验积累而保留下来，它可能为 AI 扩展能力提供一条新的路径，也值得在智能体协作和 AI 安全中检验。目前的实测尚未显示稳定的判断内化、安全复用或风险受控下的长期净成本收益。[研究成果与理论发展方向](research/2026-12-05-stage-results/README.md) · [成果总表](research/2026-12-05-stage-results/findings.csv)
 
 ## 证据与历史档案 | Evidence and historical records
 
-- [2026-12-04 首页历史快照（更新前完整研究摘要）](README.history-2026-12-04.md)：保留 0.1—0.5 各轮原始首页实验摘要、逐组数据、成本记录和当时的研究定位；仅供历史查阅，当前研究结论以本页及 12 月 5 日公开报告为准。 / Historical README snapshot (before the current update; not the current version notice).
+- [按日期浏览研究目录](research/README.md) · [12 月 5 日公开证据及复现边界](research/2026-12-05-stage-results/evidence.md)
+- [跨任务关系研究](research/2026-12-03-relation-reuse/README.md) · [双路径交叉报告](research/2026-12-03-relation-reuse/03-cross-analysis.md) · [任务与关系矩阵](research/2026-12-03-relation-reuse/task-relation-matrix.csv)
+- [0.5 第三方文本层实验](experiments/2026-12-02-protocol-0.5-text-layer/README.md) · [0.4 实验](experiments/2026-12-02-protocol-0.4/README.md) · [0.3 实验](experiments/2026-12-02-protocol-0.3/README.md) · [0.2 实验](experiments/2026-12-01-protocol-0.2/README.md) · [早期归属专项](experiments/2026-11-30-judgment-attribution/README.md)
 
-- [2026-12-04 阶段性公开研究证据、原发布报告及证据包](research/2026-12-04-public-evidence/README.md)
-- [2026-12-03 跨任务运算关系研究](research/2026-12-03-relation-reuse/README.md) · [双路径交叉报告](research/2026-12-03-relation-reuse/03-cross-analysis.md) · [任务—关系矩阵](research/2026-12-03-relation-reuse/task-relation-matrix.csv)
-- [0.5 第三方文本层实验](experiments/2026-12-02-protocol-0.5-text-layer/README.md)
-- [0.4 实验](experiments/2026-12-02-protocol-0.4/README.md) · [0.3 实验](experiments/2026-12-02-protocol-0.3/README.md) · [0.2 实验](experiments/2026-12-01-protocol-0.2/README.md) · [早期专项复测](experiments/2026-11-30-judgment-attribution/README.md)
+### 2026-12-04｜阶段性研究成果（历史摘要）
 
-既有公开报告、实验记录及版本历史继续保留。12 月 4 日的历史摘要未计入当时尚未核验的独立功能模块与运算范围专项。12 月 5 日的独立审读已将其单列，详见[研究目录](research/README.md)。
+0.6 的既有配对报告记载，16 题中有 8 题出现有据新增，8 题出现无据新增，5 题关系改变，6 题结论改变（4 题更符合材料、2 题更偏离）。这些类别有重叠。12 月 5 日审读时未取得两批各 32 次运行的完整逐次日志，此处按报告级证据登记。历史报告中的 1,883 采用跨批记录口径，独立题量需按题号与情境另计。[12 月 4 日研究报告](research/2026-12-04-public-evidence/origin-ai-research-final-2026-12-04.md) · [当日公开证据包](research/2026-12-04-public-evidence/README.md) · [首页历史快照](README.history-2026-12-04.md)
 
 ## 协议正文与公开范围 | Protocol and disclosure
 
-原点＝主体＝存在＝可校＝文明。五端不是数值等同。本仓库为自然语言研究原型，并非经验证的可执行引擎、SDK、模型权重或产品。
+本仓库收录自然语言研究原型。研发记录涵盖 0.1—0.6，正式公开的中文正文截至 0.5。下列 0.5 原文对应 12 月 2 日 ChatGPT 封存实验。第三方文本层实验所用 0.5 文本的校验值不同。0.6 和后期专项按各自的公开范围提供现象、汇总或选例。[原点学元理论公开文本](https://github.com/YuanDianXue/yuandianxue-originology)
 
-- [0.5 中文正文（当前公开版本，12月2日 ChatGPT 封存实验实际受测文本）](protocols/0.5/protocol.zh-CN.md)
-- [0.4 中文正文（历史版本）](protocols/0.4/protocol.zh-CN.md)
-- [0.3](protocols/0.3/protocol.zh-CN.md) · [0.2](protocols/0.2/protocol.zh-CN.md) · [0.1](protocols/0.1/protocol.zh-CN.md)
-- [版本记录](CHANGELOG.md) · [元数据](manifest.json) · [校验清单](SHA256SUMS.txt) · [调用说明](USAGE.md) · [示例](examples/stop-and-resume.zh-CN.md)
-
-0.5 已公开上述受测正文及部分实验材料；第三方文本层实验使用的另一份 0.5 文本校验值不同，不与本次公开正文混同；0.6 仅展示实验观察及汇总结果，正文暂不公开。此后阶段保持协议版本稳定，优先研究模型理解、执行和独立功能价值。本次更新不修改协议正文，不披露未公开理论、底层实现逻辑或未完成实验方案。
+- [0.5 中文正文](protocols/0.5/protocol.zh-CN.md) · [0.4](protocols/0.4/protocol.zh-CN.md) · [0.3](protocols/0.3/protocol.zh-CN.md) · [0.2](protocols/0.2/protocol.zh-CN.md) · [0.1](protocols/0.1/protocol.zh-CN.md)
+- [版本记录](CHANGELOG.md) · [元数据](manifest.json) · [SHA-256 校验清单](SHA256SUMS.txt) · [调用说明](USAGE.md) · [使用示例](examples/stop-and-resume.zh-CN.md)
 
 ### 语言及翻译注意事项 | Language and Translation Notice
 
@@ -110,9 +65,9 @@ The original Chinese text is the reference for conceptual understanding and comp
 
 ## Research summary (English, informative)
 
-The project investigates situation assessment and reasoning scope, not just answer accuracy or compute reduction. The prior 16-task paired report using the same local model found that eight tasks exhibited additional material-grounded reasoning content after protocol loading, five exhibited relation changes, and six exhibited judgment changes (four improvements and two regressions). Eight tasks also exhibited unsupported additions. These are output-level observations, not evidence of modified model internals.
+This is the first domain application of Guo Kang’s meta-theory, Originology. The experiments ask which facts a model takes into account, which reasoning relations recur across tasks, and whether new facts and prior experience change its decisions. In nine open-ended items, the protocol group covered four evidence-backed conditions that the generic group missed and missed three that the generic group covered.
 
-Retrospective audits distinguish local validity, joint validity and final decisions. Relation matching across domains and formats suggests a research opportunity for reusable reasoning experience, but not demonstrated safe reuse or savings. Generic controls performed as well as or better than the protocol in several measures. No overall superiority, technical novelty, stable global reasoning or deployment-level safety benefit has been established. The research agenda is broader than the present implementation, and its potential benefits remain to be evaluated independently.
+A retrospective classification matched 43 of 49 relation occurrences across 17 held-out branches from six scenarios. This measures overlap in the checks the tasks require. Reliable use of prior experience and sustained changes in judgment remain open questions. The Chinese report links paired examples, adverse results and the evidence available for independent review. [Public evidence index](research/2026-12-05-stage-results/evidence.md)
 
 ## 作者工作环境 | Author's working environment
 
