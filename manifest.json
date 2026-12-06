@@ -61,5 +61,14 @@
       "data_path": "experiments/2026-12-02-protocol-0.5-text-layer/data",
       "note": "Third-party exploratory experiment; not an official result and not independently validated."
     }
-  ]
+  ],
+  "research_through": "2026-12-06",
+  "latest_research_path": "research/2026-12-06-integrated-results/README.md",
+  "checksum_manifest_scope": {
+    "type": "selected-files-only",
+    "entries": 37,
+    "eligible_repository_files": 93,
+    "unlisted_files": 56,
+    "manifest_excluded_from_self_checksum": true
+  }
 }
