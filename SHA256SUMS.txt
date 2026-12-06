@@ -1,8 +1,5 @@
 157c39908a8dbb7d171bcfa2d12a06eb329752ad5404721f7dc9e6d803e5d02c  CHANGELOG.md
 d412a469ff349271bafe0c29e0292a0e1bd6d7ce7a1066c5d3ff13849ae542f1  COPYRIGHT.zh-CN.md
-fb6ee13b00462ae98f809876f6dd087e552b982c064a70852c5c24bdbd393194  README.history-2026-12-04.md
-1082d521858491514a73c28c5434ee1e21dee9fe635671401175881b3d26f14d  README.md
-b1f709cf08acc48f967152899edf578a4d73862524f00939d29501e7bdaaf53d  USAGE.md
 ca1bfdc195d5b6039a8be5fe1c2314d7c948a9f40f2b33870e721a2bfe3a16ea  experiments/2026-12-02-protocol-0.3/README.md
 e9da7fad2abeed6748a06de5d2a127a12765c84822ee89c65334c7e6acad5e8d  experiments/2026-12-02-protocol-0.3/report.zh-CN.pdf
 ac7eeb3e5f707cdd2bb84f03710376bc586793c25c00ac24ab74dac1000c5a7a  experiments/2026-12-02-protocol-0.4/README.md
@@ -13,9 +10,10 @@ f462cc22ad08464759e3fc0bd19d4e9b745c39efb4b5c6e64329f41a1c115280  protocols/0.2/
 3e30b1a6d10b0d618c14d704c3418bd10570752f81a190f298c8def7f02b41ec  protocols/0.3/protocol.zh-CN.md
 a2302004fd7ef0264a8a82ed65d9a599a41b0d83ecbc29360731078cda4f1657  protocols/0.4/protocol.zh-CN.md
 9d1fe01f6ba47a58d2e18aebad943fcc8311b4f662f9534473181b075c41a386  protocols/0.5/protocol.zh-CN.md
-196b232807e0fb9ac477d17b965040a76291192b728612b519291622f4b0e4ca  research/2026-12-04-public-evidence/README.md
+fb6ee13b00462ae98f809876f6dd087e552b982c064a70852c5c24bdbd393194  README.history-2026-12-04.md
+ee1e7b71d0a2ca9b7c975add8a0193cf9d5ad9697212204c4bf4acbb6eccfb7c  README.md
 b8eb1ae545eb86352c5ae3b0bdd18473da761f111ff64b7ecac39f932c9b536b  research/2026-12-04-public-evidence/origin-ai-research-final-2026-12-04.md
-2f364f6cb7e3e3420a771c211bc89cc43a5c32a50de7878a5509a695198ef4a8  research/2026-12-05-stage-results/README.md
+196b232807e0fb9ac477d17b965040a76291192b728612b519291622f4b0e4ca  research/2026-12-04-public-evidence/README.md
 15a4e3e35360ccf07ceb07250a1e83abd1b1e7c2b3f8dca04b126e7c3610ec52  research/2026-12-05-stage-results/cases.md
 09d9d1067fe6d356697ade3a7efd769e4c0f16db35a5f9e1283c8b17d4b43cae  research/2026-12-05-stage-results/data/answer-flags.csv
 fb9b6e8a30a83cd78983a42fecf4de1cb9d82d721fd39a73e484d01810f8c764  research/2026-12-05-stage-results/data/answer-texts.jsonl
@@ -26,5 +24,14 @@ fb9b6e8a30a83cd78983a42fecf4de1cb9d82d721fd39a73e484d01810f8c764  research/2026-
 9c2f3ddf5c30340d147b7d38d527ce88144fb84eea558c02dcf7c278a6618cf2  research/2026-12-05-stage-results/data/three-level-outcomes.csv
 077f434808f0cc2e4da4e225d9316a49886faba27ce5267384261062446da5ac  research/2026-12-05-stage-results/evidence.md
 18151ebd95a2b75b62b1f1b77495b0ec53ed1cb6cc41c34066b86a3e72ecb700  research/2026-12-05-stage-results/findings.csv
+2f364f6cb7e3e3420a771c211bc89cc43a5c32a50de7878a5509a695198ef4a8  research/2026-12-05-stage-results/README.md
 19fe96b056bd25a2e6045a767526c30ef38337608dfbeea1f8c3b42b007d6fd3  research/2026-12-05-stage-results/report.zh-CN.pdf
-6e16a99a7451b4d39e53a32532927dd25dbba0a1a3108c0f9dbad15fb8b7aeef  research/README.md
+11521ef885ecaf309cc53196c666966935d938145d6d59426c64c5f7805d6134  research/2026-12-06-integrated-results/archive-statistics.csv
+7ed057fec95b0343e69e93558c088a5f5c51245212478b4e29925451c946984a  research/2026-12-06-integrated-results/cases.md
+9148ceb02457cb5fc1840e3bfdbe85fbba9f947d4e7680a17fdc68c82e62f7db  research/2026-12-06-integrated-results/cost-models.md
+8db2ab3d88b82a70311c15db4ef9dd68453a795727b16b471e35a91f3b5ad5c0  research/2026-12-06-integrated-results/evidence.md
+bbc1b0be945bbea3b63b2a47b8343449a030c91ba259a991632c23d492dec704  research/2026-12-06-integrated-results/findings.csv
+042a2b8557eddac91f67ee0b24398b57c88dc7d9eeba7221a8f49fb1edc5b347  research/2026-12-06-integrated-results/historical-ledger.csv
+6a6511a186a8319473ba5c86809cddeb78785d4b05a006de097c174d85966589  research/2026-12-06-integrated-results/README.md
+2de602a63eefccf54a0ab94e404f1637a411c71ba81e3dee3d4a479fc5aac9cf  research/README.md
+b1f709cf08acc48f967152899edf578a4d73862524f00939d29501e7bdaaf53d  USAGE.md
