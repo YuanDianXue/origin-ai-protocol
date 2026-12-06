@@ -4,6 +4,8 @@
 
 研究联系：yuandianxue@outlook.com
 
+后续独立审读已另行发布。 [12 月 5 日阶段性成果与理论发展方向](../2026-12-05-stage-results/README.md) · [公开数据目录](../2026-12-05-stage-results/evidence.md)
+
 ## 当日最终研究报告 | Latest research report
 
 **[原点学 AI 运算协议：阶段性研究成果与发展方向——从计算现实到判断现实](origin-ai-research-final-2026-12-04.md)**

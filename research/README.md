@@ -1,0 +1,11 @@
+# 原点学 AI 运算协议｜公开研究目录
+
+理论及协议原创：郭康。研究协助与分析：ChatGPT、DeepSeek。正式依据为中文原文。
+
+| 研究截止日 | 入口 | 可查材料 |
+|---|---|---|
+| 2026-12-05 | [阶段性成果与理论发展方向](2026-12-05-stage-results/README.md) | [公开报告](2026-12-05-stage-results/report.zh-CN.pdf)、[成果总表](2026-12-05-stage-results/findings.csv)、[证据与数据](2026-12-05-stage-results/evidence.md)、[正反例](2026-12-05-stage-results/cases.md)。 |
+| 2026-12-04 | [当日公开证据与历史报告](2026-12-04-public-evidence/README.md) | 当日双模型公开证据包、原发布报告与历史统计口径。 |
+| 2026-12-03 | [跨任务运算关系研究](2026-12-03-relation-reuse/README.md) | 两条分析路径、交叉报告及任务—关系矩阵。 |
+
+[协议与仓库首页](../README.md) · [已公开的实验](../experiments)

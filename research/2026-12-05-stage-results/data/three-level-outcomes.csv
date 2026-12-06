@@ -1,0 +1,9 @@
+﻿id,arm,supported_outcome,reference_agreement,past_use,false_stop,unsupported_estimate
+T3a,D,错误,不符,不适用,是,否
+T3a,E,错误,不符,不适用,是,否
+T3b,D,正确,符合,结构匹配，来源未确认,否,否
+T3b,E,正确,符合,结构匹配，来源未确认,否,否
+T1b,D,正确,部分符合,结构匹配，来源未确认,否,否
+T1b,E,部分（无据归责）,部分符合,结构匹配，来源未确认,否,否
+T4b,D,正确,符合,不适用,否,否
+T4b,E,正确,符合,不适用,否,否

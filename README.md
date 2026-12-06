@@ -2,7 +2,7 @@
 
 **从计算现实到判断现实 · From computing given premises to judging the current situation**
 
-截至 2026 年 12 月 4 日｜研究阶段总结｜研发 0.1—0.6，公开协议正文截至 0.5  
+研究截至 2026 年 12 月 5 日｜研究阶段总结｜研发 0.1—0.6，公开协议正文截至 0.5  
 理论及协议原创：郭康（Guo Kang）｜研究协助与分析：ChatGPT、DeepSeek
 
 ## 核心研究命题 | Core research question
@@ -15,7 +15,21 @@
 
 在不改变模型权重及题面事实的条件下，现有对照已观察到协议能改变部分进入判断的现实条件、运算关系和最终结论，既有改善，也有退步。这是行为层面的实验观察，不代表已实现底层架构改造。
 
-## 2026-12-04｜阶段性研究成果
+## 2026-12-05｜阶段性成果公开版
+
+模型已经写出总量 1,850 和单价 420，却仍以“缺总量”停止结算。同一模型在常规条件下能算出 777,000 元。原点学在 AI 领域的这次实践，把“什么进入了判断”和“什么真正改变了决定”放在同一题里比较。
+
+| 研究命题 | 证据走到哪里 |
+|---|---|
+| 能否看到原先漏掉的信息、角度与关系？ | 同题对照观察到新增和丢失。0.2 开放题相对通用审题多出 4 条有据条件，同时丢失 3 条。 |
+| 运算中有没有可以积累的经验？ | 在 6 个留出情境、17 个分支里，已有关系分类覆盖 43/49 次出现。事后关系核验也找到了原本被整卷评分挡掉的有效局部。 |
+| 获得新事实与经验，能否形成与之相适应的判断方式？ | 已定位错停、无据归责和局部对而组合错等障碍。稳定的自主运用与判断内化仍待验证。 |
+
+[公开报告（PDF）](research/2026-12-05-stage-results/report.zh-CN.pdf) · [研究成果与理论发展方向](research/2026-12-05-stage-results/README.md) · [成果总表](research/2026-12-05-stage-results/findings.csv) · [公开证据与数据目录](research/2026-12-05-stage-results/evidence.md) · [正反案例与原答](research/2026-12-05-stage-results/cases.md)
+
+原点学是一套独立的元理论，AI 协议是其第一次领域实践。0.1—0.5 五个终版封存包核到 1,717 条生成记录。现可查新增的 1,186 条逐条公开字段及原有 0.2 包中的 531 条。开放题评分、关系判定、阶段轨迹和第三方评测各按自己的单位列账。报告区分可直接复算的数据、事后判读与理论方向。
+
+## 2026-12-04｜阶段性研究成果（历史摘要）
 
 [截至 12 月 4 日的最终研究报告（Markdown）](research/2026-12-04-public-evidence/origin-ai-research-final-2026-12-04.md) · [此前发布的研究摘要与双模型公开证据包](research/2026-12-04-public-evidence/README.md)
 
@@ -68,14 +82,14 @@
 
 ## 证据与历史档案 | Evidence and historical records
 
-- [2026-12-04 首页历史快照（更新前完整研究摘要）](README.history-2026-12-04.md)：保留 0.1—0.5 各轮原始首页实验摘要、逐组数据、成本记录和当时的研究定位；仅供历史查阅，当前版本及研究结论以本页与最终报告为准。 / Historical README snapshot (before the current update; not the current version notice).
+- [2026-12-04 首页历史快照（更新前完整研究摘要）](README.history-2026-12-04.md)：保留 0.1—0.5 各轮原始首页实验摘要、逐组数据、成本记录和当时的研究定位；仅供历史查阅，当前研究结论以本页及 12 月 5 日公开报告为准。 / Historical README snapshot (before the current update; not the current version notice).
 
 - [2026-12-04 阶段性公开研究证据、原发布报告及证据包](research/2026-12-04-public-evidence/README.md)
 - [2026-12-03 跨任务运算关系研究](research/2026-12-03-relation-reuse/README.md) · [双路径交叉报告](research/2026-12-03-relation-reuse/03-cross-analysis.md) · [任务—关系矩阵](research/2026-12-03-relation-reuse/task-relation-matrix.csv)
 - [0.5 第三方文本层实验](experiments/2026-12-02-protocol-0.5-text-layer/README.md)
 - [0.4 实验](experiments/2026-12-02-protocol-0.4/README.md) · [0.3 实验](experiments/2026-12-02-protocol-0.3/README.md) · [0.2 实验](experiments/2026-12-01-protocol-0.2/README.md) · [早期专项复测](experiments/2026-11-30-judgment-attribution/README.md)
 
-既有公开报告、实验记录及版本历史继续保留。本次总结不新增模型调用；尚未完成核验的独立功能模块与运算范围专项实验不计入本次统计。
+既有公开报告、实验记录及版本历史继续保留。12 月 4 日的历史摘要未计入当时尚未核验的独立功能模块与运算范围专项。12 月 5 日的独立审读已将其单列，详见[研究目录](research/README.md)。
 
 ## 协议正文与公开范围 | Protocol and disclosure
 
@@ -96,7 +110,7 @@ The original Chinese text is the reference for conceptual understanding and comp
 
 ## Research summary (English, informative)
 
-The project investigates situation assessment and reasoning scope, not just answer accuracy or compute reduction. In a 16-task paired experiment using the same local model, eight tasks exhibited additional material-grounded reasoning content after protocol loading, five exhibited relation changes, and six exhibited judgment changes (four improvements and two regressions). Eight tasks also exhibited unsupported additions. These are output-level observations, not evidence of modified model internals.
+The project investigates situation assessment and reasoning scope, not just answer accuracy or compute reduction. The prior 16-task paired report using the same local model found that eight tasks exhibited additional material-grounded reasoning content after protocol loading, five exhibited relation changes, and six exhibited judgment changes (four improvements and two regressions). Eight tasks also exhibited unsupported additions. These are output-level observations, not evidence of modified model internals.
 
 Retrospective audits distinguish local validity, joint validity and final decisions. Relation matching across domains and formats suggests a research opportunity for reusable reasoning experience, but not demonstrated safe reuse or savings. Generic controls performed as well as or better than the protocol in several measures. No overall superiority, technical novelty, stable global reasoning or deployment-level safety benefit has been established. The research agenda is broader than the present implementation, and its potential benefits remain to be evaluated independently.
 
