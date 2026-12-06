@@ -3,13 +3,36 @@
 **从计算现实到判断现实 · From computing given premises to judging the current situation**
 
 理论及协议原创：郭康（Guo Kang）｜研究协助与分析：ChatGPT、DeepSeek  
-研究截至 **2026 年 12 月 5 日**，公开协议正文截至 **0.5**。
+研究截至 **2026 年 12 月 6 日**，公开协议正文截至 **0.5**。
 
 原点学是一套独立的元理论，AI 运算协议是它的第一次领域实践。协议把“原点＝主体＝存在＝可校＝文明”带入审题，五端相互联动、相互限权。**面对同一份材料，AI 如何判断眼前是什么情况、哪些关系值得计算？新发现的事实会改变它最后的决定吗？**
 
 [六页公开报告（PDF）](research/2026-12-05-stage-results/report.zh-CN.pdf) · [五组正反案例与原答](research/2026-12-05-stage-results/cases.md) · [证据与数据目录](research/2026-12-05-stage-results/evidence.md) · [0.5 中文协议](protocols/0.5/protocol.zh-CN.md)
 
-## 核心研究命题 | Core research question
+## 2026-12-06｜原点学 AI 领域十大实践成果
+
+[整合公开报告](research/2026-12-06-integrated-results/README.md) · [十大成果证据表](research/2026-12-06-integrated-results/findings.csv) · [历史账本](research/2026-12-06-integrated-results/historical-ledger.csv) · [归档统计](research/2026-12-06-integrated-results/archive-statistics.csv) · [现实案例](research/2026-12-06-integrated-results/cases.md) · [成本模型](research/2026-12-06-integrated-results/cost-models.md) · [证据索引](research/2026-12-06-integrated-results/evidence.md)
+
+| 实践成果 | 证据层级 |
+|---|---|
+| 1. 改变AI的思考模式 | 对照实验／报告 |
+| 2. 通过经验继续改变思考模式 | 对照实验／关系编码 |
+| 3. 通过判断减少不必要的计算 | 耗时实测／条件推导 |
+| 4. 更好理解人类现实处境 | AI现场分析／协作案例 |
+| 5. 区分自身思考与现实 | 对照实验／反例 |
+| 6. 判断任务本身是否成立 | AI现场分析／协作案例 |
+| 7. 识别自身认知缺口 | 对照实验 |
+| 8. 识别局部正确与整体错误 | 人机协作关系审读 |
+| 9. 判断建议的现实可执行性 | AI现场分析／协作案例 |
+| 10. 检验自身判断前提与运算规则 | 协作记录／对照反例 |
+
+**三个核心方向：** 改变AI认识现实与思考方式；通过经验持续校准判断；通过判断决定运算范围并改变资源分配。
+
+六个研发版本；早期1,717条封存生成记录；本轮380条归档生成记录（与历史批次交叠，不相加）；62次关系出现归纳15类，留出43/49（87.8%）；84份答卷490项关系审读。新增前置判断成本模型：以已有耗时作代理，简化回本门槛约1.62%，不是实测节省率。十项包含实测、案例、协作审读及条件推导，不代表十项稳定工程功能。
+
+以下保留12月5日阶段性报告及原公开证据，不覆盖历史结果。
+
+## 12月5日核心研究命题 | Core research question
 
 | 研究命题 | 目前的证据 |
 |---|---|
@@ -64,6 +87,8 @@
 The original Chinese text is the reference for conceptual understanding and computation. Translations must not replace it. Input and output languages are unrestricted. English summaries here are informative and do not constitute normative protocol text.
 
 ## Research summary (English, informative)
+
+The December 6 integrated report groups observed changes, case analyses and conditional cost models into ten research outcomes. The earlier 1,717 sealed generations and current archive of 380 records overlap and must not be added. The estimated 1.62% break-even threshold is a conditional calculation, not measured compute savings. [Integrated report (Chinese)](research/2026-12-06-integrated-results/README.md).
 
 This is the first domain application of Guo Kang’s meta-theory, Originology. The experiments ask which facts a model takes into account, which reasoning relations recur across tasks, and whether new facts and prior experience change its decisions. In nine open-ended items, the protocol group covered four evidence-backed conditions that the generic group missed and missed three that the generic group covered.
 
