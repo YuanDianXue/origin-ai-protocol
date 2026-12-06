@@ -7,7 +7,9 @@
 
 原点学是一套独立的元理论，AI 运算协议是它的第一次领域实践。协议把“原点＝主体＝存在＝可校＝文明”带入审题，五端相互联动、相互限权。**面对同一份材料，AI 如何判断眼前是什么情况、哪些关系值得计算？新发现的事实会改变它最后的决定吗？**
 
-[六页公开报告（PDF）](research/2026-12-05-stage-results/report.zh-CN.pdf) · [五组正反案例与原答](research/2026-12-05-stage-results/cases.md) · [证据与数据目录](research/2026-12-05-stage-results/evidence.md) · [0.5 中文协议](protocols/0.5/protocol.zh-CN.md)
+[最新整合公开报告（2026-12-06）](research/2026-12-06-integrated-results/README.md) · [十大成果证据表](research/2026-12-06-integrated-results/findings.csv) · [按日期浏览研究目录](research/README.md) · [0.5 中文协议](protocols/0.5/protocol.zh-CN.md)
+
+[12月5日阶段性报告 PDF](research/2026-12-05-stage-results/report.zh-CN.pdf) · [五组正反案例与原答](research/2026-12-05-stage-results/cases.md) · [历史证据与数据](research/2026-12-05-stage-results/evidence.md)
 
 ## 2026-12-06｜原点学 AI 领域十大实践成果
 
@@ -72,6 +74,10 @@
 ### 2026-12-04｜阶段性研究成果（历史摘要）
 
 0.6 的既有配对报告记载，16 题中有 8 题出现有据新增，8 题出现无据新增，5 题关系改变，6 题结论改变（4 题更符合材料、2 题更偏离）。这些类别有重叠。12 月 5 日审读时未取得两批各 32 次运行的完整逐次日志，此处按报告级证据登记。历史报告中的 1,883 采用跨批记录口径，独立题量需按题号与情境另计。[12 月 4 日研究报告](research/2026-12-04-public-evidence/origin-ai-research-final-2026-12-04.md) · [当日公开证据包](research/2026-12-04-public-evidence/README.md) · [首页历史快照](README.history-2026-12-04.md)
+
+## 校验清单范围 | Checksum scope
+
+`SHA256SUMS.txt` 当前列出37个选定文件的 SHA-256，不是全仓库校验清单。仓库共94个文件，其中清单本身不自校验；其余93个文件中，37个已列入、56个尚未列入。请勿将该清单理解为全仓库完整性证明。
 
 ## 协议正文与公开范围 | Protocol and disclosure
 
