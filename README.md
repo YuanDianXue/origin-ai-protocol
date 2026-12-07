@@ -11,6 +11,10 @@
 
 [12月5日阶段性报告 PDF](research/2026-12-05-stage-results/report.zh-CN.pdf) · [五组正反案例与原答](research/2026-12-05-stage-results/cases.md) · [历史证据与数据](research/2026-12-05-stage-results/evidence.md)
 
+## 2026年12月7日｜原点学常见误区解答
+
+[《原点学常见误区解答》](./原点学常见误区解答_2026-12-07.md) — 作者：郭康。当下时间对常见问题的解答，不作为永久有效的标准答案。本篇为元理论说明，不是 AI 协议版本更新。
+
 ## 2026-12-06｜原点学 AI 领域十大实践成果
 
 [整合公开报告](research/2026-12-06-integrated-results/README.md) · [十大成果证据表](research/2026-12-06-integrated-results/findings.csv) · [历史账本](research/2026-12-06-integrated-results/historical-ledger.csv) · [归档统计](research/2026-12-06-integrated-results/archive-statistics.csv) · [现实案例](research/2026-12-06-integrated-results/cases.md) · [成本模型](research/2026-12-06-integrated-results/cost-models.md) · [证据索引](research/2026-12-06-integrated-results/evidence.md)
