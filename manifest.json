@@ -66,8 +66,8 @@
   "latest_research_path": "research/2026-12-06-integrated-results/README.md",
   "checksum_manifest_scope": {
     "type": "selected-files-only",
-    "entries": 37,
-    "eligible_repository_files": 93,
+    "entries": 39,
+    "eligible_repository_files": 95,
     "unlisted_files": 56,
     "manifest_excluded_from_self_checksum": true
   }
