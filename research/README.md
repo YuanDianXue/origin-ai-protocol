@@ -4,6 +4,7 @@
 
 | 研究截止日 | 入口 | 可查材料 |
 |---|---|---|
+| 2026-12-07 | [原点学 AI 运算协议 · 三分钟测试](../experiments/three-minute-test/README.md) | [三道现实情境](../experiments/three-minute-test/试题.md)、[三模型观察与归档说明](../experiments/three-minute-test/观察与归档说明.md)，以及可直接对照的答卷和逐项编码。 |
 | 2026-12-06 | [十大实践成果整合公开版](2026-12-06-integrated-results/README.md) | [成果表](2026-12-06-integrated-results/findings.csv)、[归档统计](2026-12-06-integrated-results/archive-statistics.csv)、[成本模型](2026-12-06-integrated-results/cost-models.md)、[证据索引](2026-12-06-integrated-results/evidence.md)。 |
 | 2026-12-05 | [阶段性成果与理论发展方向](2026-12-05-stage-results/README.md) | [公开报告](2026-12-05-stage-results/report.zh-CN.pdf)、[成果总表](2026-12-05-stage-results/findings.csv)、[证据与数据](2026-12-05-stage-results/evidence.md)、[正反例](2026-12-05-stage-results/cases.md)。 |
 | 2026-12-04 | [当日公开证据与历史报告](2026-12-04-public-evidence/README.md) | 当日双模型公开证据包、原发布报告与历史统计口径。 |

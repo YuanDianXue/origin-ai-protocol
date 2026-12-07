@@ -1,5 +1,9 @@
 # 版本记录
 
+## 2026-12-07 · 三分钟公开测试
+
+- 发布[三分钟测试](experiments/three-minute-test/README.md)，附同题 A/B 输入、三道现实情境及 DeepSeek、Gemini、ChatGPT 三个来源的材料。[观察与归档说明](experiments/three-minute-test/观察与归档说明.md)登记了原答来源、编码口径与缺失记录。
+
 ## 2026-12-07 · 公开研究勘误
 
 - 按第三方运行记录订正 0.5 受测文本的 SHA-256。补入 24 张经验卡条件的逐题原判，分别列出事后语义判读、自动评分和 token 用量，提供离线复核命令与 LoRA 重评分所需材料的说明。[第三方实验与逐题依据](experiments/2026-12-02-protocol-0.5-text-layer/README.md)

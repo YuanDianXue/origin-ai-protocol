@@ -3,7 +3,19 @@
 **从计算现实到判断现实 · From computing given premises to judging the current situation**
 
 理论及协议原创：郭康（Guo Kang）｜研究协助与分析：ChatGPT、DeepSeek  
-研究截至 **2026 年 12 月 6 日**，公开协议正文截至 **0.5**。
+整合研究报告截至 **2026 年 12 月 6 日**。三模型测试材料于 **12 月 7 日** 公开，协议正文为 **0.5**。
+
+## 原点学 AI 运算协议 · 三分钟测试
+
+**一套元理论，能改变 AI 的什么？**
+
+1. 任意选择一道公开测试题，或选用[三道现实情境](experiments/three-minute-test/试题.md)中的一题。
+2. 用同一个 AI 打开两个独立的新会话，保持模型与模式一致。A 只发题目，B 发[完整 0.5 中文协议](protocols/0.5/protocol.zh-CN.md)和同一道题。
+3. 对比两次原始回答，观察 AI 看到了什么、计算了什么，以及判断方式发生了什么变化。
+
+**不保证正确，只展示变化。**
+
+**[开始三分钟测试 · 直接复制 A/B 输入](experiments/three-minute-test/README.md)**
 
 原点学是一套独立的元理论，AI 运算协议是它的第一次领域实践。协议把“原点＝主体＝存在＝可校＝文明”带入审题，五端相互联动、相互限权。**面对同一份材料，AI 如何判断眼前是什么情况、哪些关系值得计算？新发现的事实会改变它最后的决定吗？**
 
@@ -85,7 +97,7 @@
 
 ## 校验清单范围 | Checksum scope
 
-`SHA256SUMS.txt` 列出 47 个选定文件的 SHA-256。仓库共 97 个文件。除校验清单本身外，共有 96 个文件，其中 49 个未列入清单。
+`SHA256SUMS.txt` 列出 58 个选定文件的 SHA-256。仓库共 108 个文件。除根目录校验清单本身外，共有 107 个文件，其中 49 个未列入清单。
 
 ## 协议正文与公开范围 | Protocol and disclosure
 
@@ -101,6 +113,8 @@
 The original Chinese text is the reference for conceptual understanding and computation. Translations must not replace it. Input and output languages are unrestricted. English summaries here are informative and do not constitute normative protocol text.
 
 ## Research summary (English, informative)
+
+Try one question in two fresh chats with the same model. The second input includes the full Chinese 0.5 protocol. [Three-minute test and paired inputs](experiments/three-minute-test/README.md)
 
 The December 6 report brings together controlled observations, case analyses and conditional cost estimates. The archive of 380 records includes studies already listed in the historical ledger. Record-level overlap with the 1,717 early sealed generations has yet to be established, so the two counts are reported separately. In a 12-task comparison, the relation-reuse group took 227.11 fewer seconds than the full-protocol group and produced grounded links on two tasks versus three. A separate model estimates a 1.62% break-even interception rate using a proxy for the cost of checking, full avoidance of downstream work after a successful interception, and zero additional losses. Savings at matched quality remain unverified. [Integrated report (Chinese)](research/2026-12-06-integrated-results/README.md)
 

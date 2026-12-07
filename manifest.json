@@ -63,13 +63,21 @@
       "protocol_sha256_source": "experiments/2026-12-02-protocol-0.5-text-layer/data/reuse_probe.json"
     }
   ],
-  "research_through": "2026-12-06",
-  "latest_research_path": "research/2026-12-06-integrated-results/README.md",
+  "research_through": "2026-12-07",
+  "latest_research_path": "experiments/three-minute-test/观察与归档说明.md",
   "checksum_manifest_scope": {
     "type": "selected-files-only",
-    "entries": 47,
-    "eligible_repository_files": 96,
+    "entries": 58,
+    "eligible_repository_files": 107,
     "unlisted_files": 49,
     "manifest_excluded_from_self_checksum": true
+  },
+  "latest_integrated_report_path": "research/2026-12-06-integrated-results/README.md",
+  "three_minute_test": {
+    "protocol_version": "0.5",
+    "entry_path": "experiments/three-minute-test/README.md",
+    "archive_path": "experiments/three-minute-test/three-models.zip",
+    "archive_sha256": "c1299e8cae0b9c371a62dbefd5713518743b11ab406a7a39845b59a8b999af10",
+    "checksums_path": "experiments/three-minute-test/SHA256SUMS.txt"
   }
 }
