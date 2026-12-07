@@ -55,20 +55,21 @@
       "name": "prototype-0.5-text-layer",
       "executor": "DeepSeek Harness agent (third party, not the author)",
       "protocol_version": "0.5",
-      "protocol_sha256": "f6d149292be07e62b06027341508b38d8726ea560e33fede7394dfaec6c44659c",
+      "protocol_sha256": "f6d149292be07e62b06027341508b38d8726ea560e33fede7394dfae6c44659c",
       "summary_path": "experiments/2026-12-02-protocol-0.5-text-layer/README.md",
-      "summary_sha256": "dd6e6dafbb12107137d2ad238afb2a485aa06a7d9d81cbbd4dbe2ec36e79d8fe",
+      "summary_sha256": "3b574c5031a01f916891b283a9e635d34e184e740caf54419da3bd2579de74b0",
       "data_path": "experiments/2026-12-02-protocol-0.5-text-layer/data",
-      "note": "Third-party exploratory experiment; not an official result and not independently validated."
+      "note": "Third-party exploratory experiment; not an official result and not independently validated.",
+      "protocol_sha256_source": "experiments/2026-12-02-protocol-0.5-text-layer/data/reuse_probe.json"
     }
   ],
   "research_through": "2026-12-06",
   "latest_research_path": "research/2026-12-06-integrated-results/README.md",
   "checksum_manifest_scope": {
     "type": "selected-files-only",
-    "entries": 39,
-    "eligible_repository_files": 95,
-    "unlisted_files": 56,
+    "entries": 47,
+    "eligible_repository_files": 96,
+    "unlisted_files": 49,
     "manifest_excluded_from_self_checksum": true
   }
 }

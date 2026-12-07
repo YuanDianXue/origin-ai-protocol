@@ -23,7 +23,7 @@
 |---|---|
 | 1. 改变AI的思考模式 | 对照实验／报告 |
 | 2. 通过经验继续改变思考模式 | 对照实验／关系编码 |
-| 3. 通过判断减少不必要的计算 | 耗时实测／条件推导 |
+| 3. 判断能否减少计算？耗时对照与回本条件 | 耗时实测／条件推导 |
 | 4. 更好理解人类现实处境 | AI现场分析／协作案例 |
 | 5. 区分自身思考与现实 | 对照实验／反例 |
 | 6. 判断任务本身是否成立 | AI现场分析／协作案例 |
@@ -34,7 +34,11 @@
 
 **三个核心方向：** 改变AI认识现实与思考方式；通过经验持续校准判断；通过判断决定运算范围并改变资源分配。
 
-六个研发版本；早期1,717条封存生成记录；本轮380条归档生成记录（与历史批次交叠，不相加）；62次关系出现归纳15类，留出43/49（87.8%）；84份答卷490项关系审读。新增前置判断成本模型：以已有耗时作代理，简化回本门槛约1.62%，不是实测节省率。十项包含实测、案例、协作审读及条件推导，不代表十项稳定工程功能。
+表中十项包括对照观察、现场案例、事后审读和条件推导。每项的可重复性与适用范围须按各自证据判断。
+
+研发记录涵盖六个版本。早期五版封存 1,717 条生成记录。12 月 6 日归档的 380 条记录包含历史账本已列的成本、主动发现等专项。公开账本尚未逐条核定这 380 条与早期 1,717 条的重合范围，两项分别列示。关系研究从 62 次出现归纳出 15 类，在留出材料中覆盖 43/49 次（87.8%）。另对 84 份答卷作了 490 项关系审读。[历史账本](research/2026-12-06-integrated-results/historical-ledger.csv) · [归档统计](research/2026-12-06-integrated-results/archive-statistics.csv)
+
+在 12 题经验复用对照中，原点学经验卡组比每题加载全文的组少用 **227.11 秒**，有材料支持的联动从 **3/12 降至 2/12**。另一项模型用历史平均耗时估计前置检查成本，在成功拦截能避免全部下游工作、忽略误拦等额外损失时，推得回本所需的有效拦截比例约为 **1.62%**。同等判断质量下的实际净节省仍待验证。[七组实测](research/2026-12-05-stage-results/data/reuse-costs.csv) · [回本模型及假设](research/2026-12-06-integrated-results/cost-models.md)
 
 以下保留12月5日阶段性报告及原公开证据，不覆盖历史结果。
 
@@ -81,7 +85,7 @@
 
 ## 校验清单范围 | Checksum scope
 
-`SHA256SUMS.txt` 当前列出39个选定文件的 SHA-256，不是全仓库校验清单。仓库共96个文件，其中清单本身不自校验；其余95个文件中，39个已列入、56个尚未列入。请勿将该清单理解为全仓库完整性证明。
+`SHA256SUMS.txt` 列出 47 个选定文件的 SHA-256。仓库共 97 个文件。除校验清单本身外，共有 96 个文件，其中 49 个未列入清单。
 
 ## 协议正文与公开范围 | Protocol and disclosure
 
@@ -98,7 +102,7 @@ The original Chinese text is the reference for conceptual understanding and comp
 
 ## Research summary (English, informative)
 
-The December 6 integrated report groups observed changes, case analyses and conditional cost models into ten research outcomes. The earlier 1,717 sealed generations and current archive of 380 records overlap and must not be added. The estimated 1.62% break-even threshold is a conditional calculation, not measured compute savings. [Integrated report (Chinese)](research/2026-12-06-integrated-results/README.md).
+The December 6 report brings together controlled observations, case analyses and conditional cost estimates. The archive of 380 records includes studies already listed in the historical ledger. Record-level overlap with the 1,717 early sealed generations has yet to be established, so the two counts are reported separately. In a 12-task comparison, the relation-reuse group took 227.11 fewer seconds than the full-protocol group and produced grounded links on two tasks versus three. A separate model estimates a 1.62% break-even interception rate using a proxy for the cost of checking, full avoidance of downstream work after a successful interception, and zero additional losses. Savings at matched quality remain unverified. [Integrated report (Chinese)](research/2026-12-06-integrated-results/README.md)
 
 This is the first domain application of Guo Kang’s meta-theory, Originology. The experiments ask which facts a model takes into account, which reasoning relations recur across tasks, and whether new facts and prior experience change its decisions. In nine open-ended items, the protocol group covered four evidence-backed conditions that the generic group missed and missed three that the generic group covered.
 
