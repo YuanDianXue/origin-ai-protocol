@@ -1,5 +1,9 @@
 # 版本记录
 
+## 2026-12-08 · 三分钟测试反馈
+
+- [测试页](experiments/three-minute-test/README.md)增加简短反馈入口与可转发出处，保留 12 月 7 日整理包的固定链接。
+
 ## 2026-12-07 · 三分钟公开测试
 
 - 发布[三分钟测试](experiments/three-minute-test/README.md)，附同题 A/B 输入、三道现实情境及 DeepSeek、Gemini、ChatGPT 三个来源的材料。[观察与归档说明](experiments/three-minute-test/观察与归档说明.md)登记了原答来源、编码口径与缺失记录。

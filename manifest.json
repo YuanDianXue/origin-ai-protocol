@@ -77,7 +77,7 @@
     "protocol_version": "0.5",
     "entry_path": "experiments/three-minute-test/README.md",
     "archive_path": "experiments/three-minute-test/three-models.zip",
-    "archive_sha256": "c1299e8cae0b9c371a62dbefd5713518743b11ab406a7a39845b59a8b999af10",
+    "archive_sha256": "fb3508912058706a98f0f463ebf7062211f895bd804273ee8fb25be7910f71fe",
     "checksums_path": "experiments/three-minute-test/SHA256SUMS.txt"
   }
 }

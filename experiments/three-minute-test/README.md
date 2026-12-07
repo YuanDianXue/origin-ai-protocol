@@ -372,8 +372,16 @@ DeepSeek 实验执行方在会话中给出的总结：
 | Gemini 普通对话 | AI 裁员、拥堵收费与限行、模型权重公开 | [A 组](gemini/A.md) · [B 组](gemini/B.md) |
 | ChatGPT 工作模式（用户提供的运行标记） | 与 Gemini 相同的三道现实情境 | [A 组](chatgpt/A.md) · [B 组](chatgpt/B.md) |
 
-[三模型观察与归档说明](观察与归档说明.md) · [下载整理包（ZIP）](https://github.com/YuanDianXue/origin-ai-protocol/raw/refs/heads/main/experiments/three-minute-test/three-models.zip) · [文件校验](SHA256SUMS.txt)
+[三模型观察与归档说明](观察与归档说明.md) · [下载当前整理包（ZIP）](https://github.com/YuanDianXue/origin-ai-protocol/raw/refs/heads/main/experiments/three-minute-test/three-models.zip) · [文件校验](SHA256SUMS.txt)
 
 理论及协议原创：郭康。原点学是一套独立的元理论体系，AI 运算协议是其第一次领域实践。以上为探索性输出观察，不代表已经验证的稳定能力、正确率提升、底层机制改变或技术独特性。协议本身及其结果均不得免于可校。
 
-本次公开日期为 2026 年 12 月 7 日。公开中文协议以仓库原文为准：[协议入口](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/protocols/0.5/protocol.zh-CN.md)。本整理包不修改协议或研究许可，非新增协议版本。
+三模型材料于 2026 年 12 月 7 日首次公开，12 月 8 日补入反馈入口。[12 月 7 日整理包](https://github.com/YuanDianXue/origin-ai-protocol/raw/967fdd230ff9f58a43d67f7566a12f39d5cb9848/experiments/three-minute-test/three-models.zip)仍可核对。公开中文协议以仓库原文为准：[协议入口](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/protocols/0.5/protocol.zh-CN.md)。本整理包不修改协议或研究许可，非新增协议版本。
+
+## 试完，留一句反馈
+
+你用的是哪个模型？两份回答里，哪一句最值得保留或纠正？没看出差异也可以说。
+
+可以直接回复你看到这道题的原帖，也可以[在 GitHub 留下反馈](https://github.com/YuanDianXue/origin-ai-protocol/issues/new?title=%E4%B8%89%E5%88%86%E9%92%9F%E5%A4%8D%E6%B5%8B+%C2%B7+0.5&body=%E6%88%91%E7%94%A8%E7%9A%84%E6%A8%A1%E5%9E%8B%EF%BC%9A%0A%0A%E6%88%91%E6%83%B3%E4%BF%9D%E7%95%99%E6%88%96%E7%BA%A0%E6%AD%A3%E7%9A%84%E4%B8%80%E5%8F%A5%EF%BC%88%E4%B9%9F%E5%8F%AF%E4%BB%A5%E5%86%99%E2%80%9C%E4%B8%A4%E6%AC%A1%E6%B2%A1%E6%9C%89%E6%98%8E%E6%98%BE%E5%B7%AE%E5%BC%82%E2%80%9D%EF%BC%89%EF%BC%9A%0A%0A%E9%80%89%E5%A1%AB%EF%BC%9A%E5%8E%9F%E9%A2%98%E5%92%8C%E4%B8%A4%E4%BB%BD%E5%8E%9F%E7%AD%94%EF%BC%8C%E6%88%96%E5%B7%B2%E6%9C%89%E5%85%AC%E5%BC%80%E5%B8%96%E7%9A%84%E9%93%BE%E6%8E%A5%E3%80%82)。愿意让别人复核的话，再附上原题和 A、B 两份原答或公开链接。
+
+分享时可复制这一行：原点学 AI 运算协议 0.5 · 郭康 · [三分钟测试与原题](https://github.com/YuanDianXue/origin-ai-protocol/blob/main/experiments/three-minute-test/README.md)。
