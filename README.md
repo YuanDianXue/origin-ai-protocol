@@ -3,6 +3,7 @@
 **从计算现实到判断现实 · From computing given premises to judging the current situation**
 
 理论及协议原创：郭康（Guo Kang）｜研究协助与分析：ChatGPT、DeepSeek  
+研究者标识 / ORCID（郭康 / Kang Guo）：[0009-0000-0281-169X](https://orcid.org/0009-0000-0281-169X) · [引用信息 / Citation](./CITATION.cff)  
 整合研究报告截至 **2026 年 12 月 6 日**。三模型测试材料于 **12 月 7 日** 公开，协议正文为 **0.5**。
 
 ## 2026年12月9日｜原点学：元理论总纲（重修稿）
