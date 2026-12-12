@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "引用协议时请注明郭康、实际使用的中文协议版本及原文来源。本首选引用指向公开原型0.5；研究报告及实验应另行按实际材料引用。"
+title: "原点学 AI 运算协议 | Origin Theory AI Protocol"
+authors:
+  - family-names: Guo
+    given-names: Kang
+    orcid: "https://orcid.org/0009-0000-0281-169X"
+url: "https://github.com/YuanDianXue/origin-ai-protocol"
+preferred-citation:
+  type: manual
+  title: "原点学 AI 运算协议 · 原型 0.5"
+  authors:
+    - family-names: Guo
+      given-names: Kang
+      orcid: "https://orcid.org/0009-0000-0281-169X"
+  version: "0.5"
+  year: 2026
+  date-published: "2026-12-04"
+  languages:
+    - zh
+  url: "https://github.com/YuanDianXue/origin-ai-protocol/blob/ddcc4caf181277184ecb7ea2df1aa4c296db5b71/protocols/0.5/protocol.zh-CN.md"
+keywords:
+  - "Originology"
+  - "AI reasoning"
+  - "AI protocol"
+  - "judgment"
+  - "calibratability"
