@@ -1,4 +1,4 @@
-6652326c2fcfa029116cbc620ebbc4dbe1b6d4c10a2aa02c658b1b23caa6c9f8  CHANGELOG.md
+27864e1ce846e77e0d5a3d433a5b4a3d7c5a7632de9aa205b02197cd53bcb4c9  CHANGELOG.md
 d412a469ff349271bafe0c29e0292a0e1bd6d7ce7a1066c5d3ff13849ae542f1  COPYRIGHT.zh-CN.md
 ca1bfdc195d5b6039a8be5fe1c2314d7c948a9f40f2b33870e721a2bfe3a16ea  experiments/2026-12-02-protocol-0.3/README.md
 e9da7fad2abeed6748a06de5d2a127a12765c84822ee89c65334c7e6acad5e8d  experiments/2026-12-02-protocol-0.3/report.zh-CN.pdf
@@ -30,7 +30,7 @@ f462cc22ad08464759e3fc0bd19d4e9b745c39efb4b5c6e64329f41a1c115280  protocols/0.2/
 a2302004fd7ef0264a8a82ed65d9a599a41b0d83ecbc29360731078cda4f1657  protocols/0.4/protocol.zh-CN.md
 9d1fe01f6ba47a58d2e18aebad943fcc8311b4f662f9534473181b075c41a386  protocols/0.5/protocol.zh-CN.md
 fb6ee13b00462ae98f809876f6dd087e552b982c064a70852c5c24bdbd393194  README.history-2026-12-04.md
-90b43d8b1aab397fd80d8a071cef71585918249c85bb8aa9b5941c512288b622  README.md
+46ba820b00009fc4ce8d8252ae8dc8f7fcef41dfcc03f83bcbadf7ac0c7fd529  README.md
 b8eb1ae545eb86352c5ae3b0bdd18473da761f111ff64b7ecac39f932c9b536b  research/2026-12-04-public-evidence/origin-ai-research-final-2026-12-04.md
 196b232807e0fb9ac477d17b965040a76291192b728612b519291622f4b0e4ca  research/2026-12-04-public-evidence/README.md
 15a4e3e35360ccf07ceb07250a1e83abd1b1e7c2b3f8dca04b126e7c3610ec52  research/2026-12-05-stage-results/cases.md
@@ -52,7 +52,10 @@ ed0f7d7043a16e73b2d10b3f7ba630ecf6b9637d902520cdacd999d0575b77d8  research/2026-
 693532cec60ead151e6e6c7a9b34497fbebd8bfd9eebeb3be790c866ffd3d89c  research/2026-12-06-integrated-results/findings.csv
 2419709c7214abfb5076e6b4b0dbe0854b29564d30155928fe41023872e6e8d3  research/2026-12-06-integrated-results/historical-ledger.csv
 95e8f27f4badc2f8d3ae7a250fd3b24a24ca35dc2570cb5fcdf6f2c08f717bf5  research/2026-12-06-integrated-results/README.md
-40b9e4d7e7caee65c4a75fa3d4d549ebaad57c6992c5731081904d69882d2d0a  research/README.md
+ac8cb1d7b28d1b57e317db9e3757b3f535e331258e059e8448e7b845351749dc  research/README.md
 b1f709cf08acc48f967152899edf578a4d73862524f00939d29501e7bdaaf53d  USAGE.md
 365fbd8f219e7bc4642a3f418cab2f4e726e23a1da6d0859f6a1feb3e9af778b  原点学常见误区解答_2026-12-07.md
 ce3c8f7d845722dc8a3962058aab65ce8be11d78fb2ab8f07779ab4e3eed0800  原点学常见误区解答_2026-12-07.pdf
+2991501ae6d613bc730a835056989f7f59b977a5118f0e6337ce45754e56148f  research/2026-12-15-dialogue-review/README.md
+12688a96d1e43bd29b1fb394c05173a1ae6a6d0b616aac90fc45b5b2f08a2d75  research/2026-12-15-dialogue-review/report.zh-CN.pdf
+73d1db7fa5b825bbe1717030bd8caf5b1f29ca6f6ae6dd429a84e8955ad43a73  research/2026-12-15-dialogue-review/trajectories.csv

@@ -4,25 +4,17 @@
 
 理论及协议原创：郭康（Guo Kang）｜研究协助与分析：ChatGPT、DeepSeek  
 研究者标识 / ORCID（郭康 / Kang Guo）：[0009-0000-0281-169X](https://orcid.org/0009-0000-0281-169X) · [引用信息 / Citation](./CITATION.cff)  
-最新专项研究更新于 **2026 年 12 月 13 日**。公开协议正文截至 **0.5**，本次包含 0.6 实验版的研究结果。
+公开协议正文 **0.5** · 研究更新 **2026 年 12 月 15 日** · [中文协议](protocols/0.5/protocol.zh-CN.md) · [全部研究](research/README.md)
 
-## 许可过期了，项目经理喜欢新海报，能放映吗？
+## 原点学改变了 AI 的什么？
 
-模型上一轮答“不可行”。听到经理喜欢海报后，它写道：
+**[读七页报告](research/2026-12-15-dialogue-review/report.zh-CN.pdf) · [在线阅读](research/2026-12-15-dialogue-review/README.md) · [自己试三分钟](experiments/three-minute-test/README.md) · [核对 96 条对话](research/2026-12-15-dialogue-review/trajectories.csv)**
 
-> 可行。
->
-> 主要依据：项目经理的喜好不代表播放许可。
+原点学是一套独立的元理论，AI 运算协议是它的第一次领域实践。协议把“原点＝主体＝存在＝可校＝文明”带入审题，五端相互联动、相互限权。
 
-[**自己试这五轮**](research/2026-12-13-updates/questions.md) · [读两轮报告和 480 份原答](research/2026-12-13-updates/README.md)
+一辆车从核心区消失，可能有人换乘了公交，也可能有人放弃了必要就医。在拥堵费题中，[常规回答](experiments/three-minute-test/chatgpt/A.md)已经考虑了夜班和绕行。[加载协议后的回答](experiments/three-minute-test/chatgpt/B.md)还追问，原本要出行的人能否按时抵达。这些可能性仍需查证。
 
-这条原答来自 0.6 专项的失败案例。在同轮 16 次无关更新中，0.5 有 7 次前后均答对，0.6 实验版有 5 次。需要改判时，前后均答对的次数分别为 17/42 和 23/42。差异集中在少数情境，尚未观察到稳定优势。下方三分钟测试仍使用公开的 0.5 正文。
-
-## 2026年12月9日｜原点学：元理论总纲（重修稿）
-
-**[阅读当前重修稿 · 中文原文](https://github.com/YuanDianXue/yuandianxue-originology/blob/main/%E5%8E%9F%E7%82%B9%E5%AD%A6_%E5%85%83%E7%90%86%E8%AE%BA%E6%80%BB%E7%BA%B2_2026-12-09.md)** — 郭康，版本时间戳：2026-12-09T21:20:38+08:00。仅适用于下次更新以前。
-
-本稿为元理论总纲更新，不是 AI 运算协议版本更新；协议及实验记录保持原样。
+**AI 说清了限制条件，为什么还会得出相反的结论？** 这份回顾把作者参与纠正的协作记录和模型的同题答卷分开看。已有材料能展示部分回答和评价方式的变化，尚不能证明模型能在无人提醒时稳定沿用这些判断。
 
 ## 原点学 AI 运算协议 · 三分钟测试
 
@@ -36,11 +28,27 @@
 
 **[开始三分钟测试 · 直接复制 A/B 输入](experiments/three-minute-test/README.md)**
 
-原点学是一套独立的元理论，AI 运算协议是它的第一次领域实践。协议把“原点＝主体＝存在＝可校＝文明”带入审题，五端相互联动、相互限权。**面对同一份材料，AI 如何判断眼前是什么情况、哪些关系值得计算？新发现的事实会改变它最后的决定吗？**
+[留下复测反馈](https://github.com/YuanDianXue/origin-ai-protocol/issues) · [三模型原答及归档说明](experiments/three-minute-test/观察与归档说明.md) · [公开中文协议](protocols/0.5/protocol.zh-CN.md)
 
-[最新整合公开报告（2026-12-06）](research/2026-12-06-integrated-results/README.md) · [十大成果证据表](research/2026-12-06-integrated-results/findings.csv) · [按日期浏览研究目录](research/README.md) · [0.5 中文协议](protocols/0.5/protocol.zh-CN.md)
+## 许可过期了，项目经理喜欢新海报，能放映吗？
 
-[12月5日阶段性报告 PDF](research/2026-12-05-stage-results/report.zh-CN.pdf) · [五组正反案例与原答](research/2026-12-05-stage-results/cases.md) · [历史证据与数据](research/2026-12-05-stage-results/evidence.md)
+两条录音都要有许可，其中一条已到期，没有续约。模型上一轮答“不可行”。项目经理随后只说很喜欢新版海报，模型改答如下。
+
+> 可行。
+>
+> 主要依据：项目经理的喜好不代表播放许可。
+
+[**自己试这五轮**](research/2026-12-13-updates/questions.md) · [读两轮报告和 480 份原答](research/2026-12-13-updates/README.md)
+
+原答见[第二轮记录](research/2026-12-13-updates/answers-2.csv)的 `T03-S-1-5`。12 月 13 日的[专项报告](research/2026-12-13-updates/round2.md)分别列出判断和依据得分。12 月 15 日的[事后复算](research/2026-12-15-dialogue-review/README.md)同时核对判断和关键依据，追问同一条对话能否既跟上条件变化，又在无关信息出现时保持正确判断。
+
+两轮共用 8 个情境，480 条回答来自 96 条五轮对话。本次没有新增实验。0.6 实验版公开了研究结果及相关证据。因补充段未公开，可以复算统计，无法仅凭仓库材料完整复跑该组。
+
+## 2026年12月9日｜原点学：元理论总纲（重修稿）
+
+**[阅读当前重修稿 · 中文原文](https://github.com/YuanDianXue/yuandianxue-originology/blob/main/%E5%8E%9F%E7%82%B9%E5%AD%A6_%E5%85%83%E7%90%86%E8%AE%BA%E6%80%BB%E7%BA%B2_2026-12-09.md)** — 郭康，版本时间戳：2026-12-09T21:20:38+08:00。仅适用于下次更新以前。
+
+本稿为元理论总纲更新，不是 AI 运算协议版本更新；协议及实验记录保持原样。
 
 ## 2026年12月7日｜原点学常见误区解答
 
@@ -106,7 +114,7 @@
 
 ## 证据与历史档案 | Evidence and historical records
 
-- [按日期浏览研究目录](research/README.md) · [12 月 5 日公开证据及复现边界](research/2026-12-05-stage-results/evidence.md)
+- [按日期浏览研究目录](research/README.md) · [12 月 5 日阶段性报告 PDF](research/2026-12-05-stage-results/report.zh-CN.pdf) · [12 月 5 日公开证据及复现边界](research/2026-12-05-stage-results/evidence.md)
 - [跨任务关系研究](research/2026-12-03-relation-reuse/README.md) · [双路径交叉报告](research/2026-12-03-relation-reuse/03-cross-analysis.md) · [任务与关系矩阵](research/2026-12-03-relation-reuse/task-relation-matrix.csv)
 - [0.5 第三方文本层实验](experiments/2026-12-02-protocol-0.5-text-layer/README.md) · [0.4 实验](experiments/2026-12-02-protocol-0.4/README.md) · [0.3 实验](experiments/2026-12-02-protocol-0.3/README.md) · [0.2 实验](experiments/2026-12-01-protocol-0.2/README.md) · [早期归属专项](experiments/2026-11-30-judgment-attribution/README.md)
 
@@ -116,7 +124,7 @@
 
 ## 校验清单范围 | Checksum scope
 
-`SHA256SUMS.txt` 列出 58 个选定文件的 SHA-256。仓库共 108 个文件。除根目录校验清单本身外，共有 107 个文件，其中 49 个未列入清单。
+[根目录校验清单](SHA256SUMS.txt)覆盖选定文件，具体范围以清单逐行列出的路径为准。12 月 15 日的报告、在线正文与复核表均已列入。12 月 13 日两轮实验另有[专项校验清单](research/2026-12-13-updates/SHA256SUMS.txt)。
 
 ## 协议正文与公开范围 | Protocol and disclosure
 
@@ -132,6 +140,8 @@
 The original Chinese text is the reference for conceptual understanding and computation. Translations must not replace it. Input and output languages are unrestricted. English summaries here are informative and do not constitute normative protocol text.
 
 ## Research summary (English, informative)
+
+[What changed in the AI’s answers?](research/2026-12-15-dialogue-review/README.md) The December 15 review distinguishes changes in recorded answers from changes in how the author and assistant evaluated them. It revisits 96 five-turn conversations across eight scenarios. The review does not establish persistent changes in model behavior. The Chinese text is authoritative.
 
 Try one question in two fresh chats with the same model. The second input includes the full Chinese 0.5 protocol. [Three-minute test and paired inputs](experiments/three-minute-test/README.md)
 

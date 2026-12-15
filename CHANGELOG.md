@@ -1,5 +1,14 @@
 # 版本记录
 
+## 2026-12-15 · 长期人机对话与判断变化
+
+- 发布[《原点学改变了 AI 的什么？》](research/2026-12-15-dialogue-review/README.md)、[PDF](research/2026-12-15-dialogue-review/report.zh-CN.pdf)和[逐条复核表](research/2026-12-15-dialogue-review/trajectories.csv)。沿用公开审读标签，按同一段对话复核改判和保持，未新增实验。
+- 更新首页、研究索引和校验清单。公开协议仍为 0.5。
+
+## 2026-12-13 · 多轮对话实验
+
+- [两轮多轮对话实验](research/2026-12-13-updates/README.md)公开了 8 个情境、480 条回答、评分说明与复算材料。0.6 实验版的补充段未公开。
+
 ## 2026-12-08 · 三分钟测试反馈
 
 - [测试页](experiments/three-minute-test/README.md)增加简短反馈入口与可转发出处，保留 12 月 7 日整理包的固定链接。
