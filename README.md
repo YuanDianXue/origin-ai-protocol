@@ -44,6 +44,8 @@
 
 两轮共用 8 个情境，480 条回答来自 96 条五轮对话。本次没有新增实验。0.6 实验版公开了研究结果及相关证据。因补充段未公开，可以复算统计，无法仅凭仓库材料完整复跑该组。
 
+**2026年12月21日 · 核心概念补充**　[《原点学：重新解释这个世界为什么是现在这个样子》](https://yuandianxue.github.io/essays/why-the-world-is-as-it-is/zh/) · [总库原文](https://github.com/YuanDianXue/yuandianxue-originology/blob/main/%E5%8E%9F%E7%82%B9%E5%AD%A6_%E9%87%8D%E6%96%B0%E8%A7%A3%E9%87%8A%E8%BF%99%E4%B8%AA%E4%B8%96%E7%95%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E7%8E%B0%E5%9C%A8%E8%BF%99%E4%B8%AA%E6%A0%B7%E5%AD%90.md)
+
 ## 2026年12月9日｜原点学：元理论总纲（重修稿）
 
 **[阅读当前重修稿 · 中文原文](https://github.com/YuanDianXue/yuandianxue-originology/blob/main/%E5%8E%9F%E7%82%B9%E5%AD%A6_%E5%85%83%E7%90%86%E8%AE%BA%E6%80%BB%E7%BA%B2_2026-12-09.md)** — 郭康，版本时间戳：2026-12-09T21:20:38+08:00。仅适用于下次更新以前。
